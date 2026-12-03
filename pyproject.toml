@@ -47,14 +47,6 @@ dev = ["martinpdes-maintenance[quality,dev]==0.2.4"]
 where = ["."]
 include = ["bornsim", "bornsim.*"]
 
-[tool.ruff]
-target-version = "py311"
-line-length = 120
-extend-exclude = ["build", "dist", "htmlcov", "docs/build", "docs/source/auto_examples"]
-
-[tool.ruff.lint]
-select = ["E4", "E7", "E9", "F"]
-
 [tool.mypy]
 files = ["bornsim/polarization.py", "bornsim/convergence.py", "bornsim/directions.py", "bornsim/series.py", "bornsim/volume.py", "bornsim/green.py", "bornsim/ensemble.py", "bornsim/api.py", "bornsim/source.py", "bornsim/solver.py", "bornsim/results.py", "bornsim/plotting.py", "bornsim/plot_style.py", "bornsim/units.py", "bornsim/medium/base.py", "bornsim/medium/random_medium.py", "bornsim/medium/random_spheres.py", "bornsim/geometry.py", "bornsim/grid.py", "bornsim/sampling.py", "bornsim/angular_data.py", "bornsim/rotation.py", "bornsim/material.py", "bornsim/ensemble_sampling.py"]
 follow_imports = "silent"
