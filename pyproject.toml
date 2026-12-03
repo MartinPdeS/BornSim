@@ -35,13 +35,13 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-release = ["martinpdes-maintenance==0.2.3"]
-testing = ["martinpdes-maintenance[testing]==0.2.3", "pytest-cov<8"]
+release = ["martinpdes-maintenance==0.2.4"]
+testing = ["martinpdes-maintenance[testing]==0.2.4"]
 test = ["BornSim[testing]"]
 documentation = [
     "MartinPdeS-docs>=0.4.0,<0.6",
 ]
-dev = ["martinpdes-maintenance[quality,dev]==0.2.3"]
+dev = ["martinpdes-maintenance[quality,dev]==0.2.4"]
 
 [tool.setuptools.packages.find]
 where = ["."]
