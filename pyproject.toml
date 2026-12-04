@@ -35,13 +35,13 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-release = ["martinpdes-maintenance==0.2.4"]
-testing = ["martinpdes-maintenance[testing]==0.2.4"]
+release = ["martinpdes-maintenance"]
+testing = ["martinpdes-maintenance[testing]"]
 test = ["BornSim[testing]"]
 documentation = [
-    "MartinPdeS-docs==0.6.1",
+    "MartinPdeS-docs",
 ]
-dev = ["martinpdes-maintenance[quality,dev]==0.2.4"]
+dev = ["martinpdes-maintenance[quality,dev]"]
 
 [tool.setuptools.packages.find]
 where = ["."]
@@ -65,4 +65,4 @@ Documentation = "https://martinpdes.github.io/BornSim/docs/latest/"
 Repository = "https://github.com/MartinPdeS/BornSim"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance==0.2.4"]
+readme = ["martinpdes-maintenance"]
