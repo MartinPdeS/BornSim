@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:14.170** total execution time for 7 files **from auto_examples/structured_media**:
+**00:14.316** total execution time for 7 files **from auto_examples/structured_media**:
 
 .. container::
 
@@ -33,23 +33,23 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_structured_media_dielectric_sphere.py` (``dielectric_sphere.py``)
-     - 00:05.774
+     - 00:05.781
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_theory_directional_interference.py` (``theory_directional_interference.py``)
-     - 00:04.997
+     - 00:05.101
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_illumination_polarization.py` (``illumination_polarization.py``)
-     - 00:01.795
+     - 00:01.802
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_periodic_array.py` (``periodic_array.py``)
-     - 00:00.507
+     - 00:00.517
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_particle_families.py` (``particle_families.py``)
-     - 00:00.410
+     - 00:00.416
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_structured_media.py` (``structured_media.py``)
-     - 00:00.390
+     - 00:00.399
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_antenna_rods.py` (``antenna_rods.py``)
-     - 00:00.296
+     - 00:00.300
      - 0.0

@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="./" data-theme="dark">
+<html lang="en" data-content_root="./" data-theme="auto">
 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Public Python API &#8212; BornSim 0.11.2 documentation</title>
+    <title>Public Python API &#8212; BornSim 0.11.3 documentation</title>
   
   
   
   <script data-cfasync="false">
-    document.documentElement.dataset.mode = localStorage.getItem("mode") || "dark";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "dark";
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "auto";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "auto";
   </script>
   <!--
     this give us a css class that will be invisible only if js is disabled
@@ -26,8 +26,8 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery.css?v=c83e6b79" />
@@ -36,16 +36,17 @@
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-rendered-html.css?v=1277b6f3" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/default.css" />
-    <link rel="stylesheet" type="text/css" href="_static/martinpdes_layout.css?v=a8cc01cd" />
+    <link rel="stylesheet" type="text/css" href="_static/martinpdes_layout.css?v=cb7b8a55" />
+    <link rel="stylesheet" type="text/css" href="_static/martinpdes_brand.css?v=51269e3d" />
     <link rel="stylesheet" type="text/css" href="_static/layout.css?v=2e40c3ce" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="_static/documentation_options.js?v=936af0a6"></script>
+    <script src="_static/documentation_options.js?v=3a2a84c0"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/sg-tags.js?v=d80f6fa4"></script>
@@ -53,9 +54,9 @@
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://raw.githubusercontent.com/MartinPdeS/BornSim/documentation_page/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.11.2';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.11.3';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             true;
         </script>
@@ -67,7 +68,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.11.2" />
+  <meta name="docsearch:version" content="0.11.3" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -75,10 +76,33 @@
     <script src="searchindex.js"></script>
   
   </head>
-  <body data-default-mode="dark">
+  
+    
+    <body data-default-mode="auto"
+          data-mpd-layout="docs"
+          >
+  
+
+  
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+    <div class="mpd-masthead d-print-none">
+      <div class="mpd-masthead-inner bd-page-width">
+        <span class="mpd-byline">
+          <span class="mpd-mark" aria-hidden="true"></span>
+          <span>Martin Poinsinet de Sivry-Houle</span>
+        </span>
+        
+          <a class="mpd-projects-link" href="https://github.com/MartinPdeS?tab=repositories">
+            Projects <span aria-hidden="true">↗</span>
+          </a>
+        
+      </div>
+    </div>
+  
 
   
   <div id="pst-scroll-pixel-helper"></div>
@@ -136,9 +160,11 @@
   
     
     
+      
     
-    <img src="_static/logo-dark.png" class="logo__image only-dark" alt="BornSim 0.11.2 documentation - Home"/>
-    <img src="_static/logo.png" class="logo__image only-light pst-js-only" alt="BornSim 0.11.2 documentation - Home"/>
+    
+    <img src="_static/logo.png" class="logo__image only-light" alt="BornSim 0.11.3 documentation - Home"/>
+    <img src="_static/logo-dark.png" class="logo__image only-dark pst-js-only" alt="BornSim 0.11.3 documentation - Home"/>
   
   
 </a></div>
@@ -454,10 +480,134 @@
 </button></div>
         <div class="sidebar-primary-item">
 
-<nav class="bd-docs-nav bd-links"
-     aria-label="Section Navigation">
-  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
-  <div class="bd-toc-item navbar-nav"></div>
+
+  
+
+
+
+  
+
+<nav class="bd-docs-nav bd-links" aria-label="API reference">
+  <p class="bd-links__title">
+    
+    <a href="#">API reference</a>
+    
+  </p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="getting_started.html">Getting started</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="guide.html">User guide</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="overview.html">Package overview</a></li>
+<li class="toctree-l2"><a class="reference internal" href="medium_visualization.html">Visualization and export</a></li>
+<li class="toctree-l2"><a class="reference internal" href="absorption.html">Absorption</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="examples.html">Examples</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="auto_examples/index.html">Example gallery</a></li>
+
+
+
+
+
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="theory_validation.html">Theory &amp; validation</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="theory.html">Theory and numerical methods</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reliability.html">Reliability and statistical interpretation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="research.html">Research uses</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">API reference</a></li>
+</ul>
+</div>
+  
+  <ul class="nav flex-column compact-api-links">
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.convergence.ConvergenceReport">ConvergenceReport</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.source.Source">Source</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.polarization.LeftCircular">LeftCircular</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.polarization.PolarizationState">PolarizationState</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.polarization.RightCircular">RightCircular</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.grid.Grid">Grid</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.directions.Directions">Directions</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.sampling.AngularSampling">AngularSampling</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.ensemble_sampling.EnsembleSampling">EnsembleSampling</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.structured.periodic.PeriodicMedium">PeriodicMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.particles.core_shell.CoreShellMedium">CoreShellMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.particles.ellipsoid.EllipsoidMedium">EllipsoidMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.particles.cylinder.CylinderMedium">CylinderMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.base.Medium">Medium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.random_spheres.RandomSphereMedium">RandomSphereMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.random_medium.ExponentialMedium">ExponentialMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.random_medium.GaussianMedium">GaussianMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.random_medium.RandomFieldMedium">RandomFieldMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.medium.random_medium.WhittleMaternMedium">WhittleMaternMedium</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.geometry.Box">Box</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.geometry.Cylinder">Cylinder</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.geometry.Ellipsoid">Ellipsoid</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.geometry.Layer">Layer</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.geometry.Sphere">Sphere</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.material.Material">Material</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.rotation.Rotation">Rotation</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.volume.Volume">Volume</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.solver.Solver">Solver</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.results.BornResult">BornResult</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.results.Result">Result</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.angular_data.AngularData">AngularData</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.series.BornSeries">BornSeries</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.ensemble.ensemble_scattering">ensemble_scattering</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.Angle">Angle</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.Dimensionless">Dimensionless</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.Length">Length</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.NoUnit">NoUnit</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.Quantity">Quantity</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.RefractiveIndex">RefractiveIndex</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.Scalar">Scalar</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.validate_annotation">validate_annotation</a></li>
+    
+    <li class="nav-item"><a class="nav-link" href="#bornsim.units.validate_quantity">validate_quantity</a></li>
+    
+  </ul>
+  
 </nav></div>
     </div>
   
@@ -513,7 +663,7 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section id="public-python-api">
+  <section class="reference-page" id="public-python-api">
 <h1>Public Python API<a class="headerlink" href="#public-python-api" title="Link to this heading">#</a></h1>
 <p>BornSim computes scattering from finite voxel samples. Choose physical units,
 spatial and angular configurations explicitly. Grid.from_extent derives an
@@ -698,16 +848,30 @@ unitless index array, converting it to the linearized contrast representation.</
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ConvergenceReport</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">results</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">labels</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">tolerance</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.01</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/convergence.html#ConvergenceReport"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.convergence.ConvergenceReport" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Compare final-order observables across an explicit refinement sequence.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>results</strong> (<em>tuple</em><em> of </em><a class="reference internal" href="#bornsim.results.Result" title="bornsim.results.Result"><em>Result</em></a>) – At least two full angular results ordered from coarse to fine. Change
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>results</strong> (<em>tuple</em><em> of </em><a class="reference internal" href="#bornsim.results.Result" title="bornsim.results.Result"><em>Result</em></a>)</p></td>
+<td><p>At least two full angular results ordered from coarse to fine. Change
 one control at a time: grid, quadrature, sample extent, ensemble size,
-or solver order. The user controls physical equivalence of the cases.</p></li>
-<li><p><strong>labels</strong> (<em>tuple</em><em> of </em><em>str</em>) – One descriptive label per calculation.</p></li>
-<li><p><strong>tolerance</strong> (<em>float</em><em>, </em><em>optional</em>) – Relative tolerance for mu_s and mu_a, absolute tolerance for g.
-Default 0.01. Stability does not certify the Born model’s validity.</p></li>
-</ul>
+or solver order. The user controls physical equivalence of the cases.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>labels</strong> (<em>tuple</em><em> of </em><em>str</em>)</p></td>
+<td><p>One descriptive label per calculation.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>tolerance</strong> (<em>float</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Relative tolerance for mu_s and mu_a, absolute tolerance for g.
+Default 0.01. Stability does not certify the Born model’s validity.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <p class="rubric">Notes</p>
@@ -770,19 +934,33 @@ affect the report.</p>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Source</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">wavelength</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">incident_direction</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(0.0,</span> <span class="pre">0.0,</span> <span class="pre">1.0)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">polarization</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/source.html#Source"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.source.Source" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Define a plane wave with arbitrary propagation and polarization.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>wavelength</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Positive, finite vacuum wavelength with explicit length units.</p></li>
-<li><p><strong>incident_direction</strong> (<em>array_like</em><em>, </em><em>optional</em>) – Real Cartesian unit 3-vector in laboratory coordinates. Defaults to
-positive z. Values must be unitless; no automatic normalization occurs.</p></li>
-<li><p><strong>polarization</strong> (<a class="reference internal" href="#bornsim.polarization.PolarizationState" title="bornsim.polarization.PolarizationState"><em>PolarizationState</em></a><em> or </em><em>array_like</em><em>, </em><em>optional</em>) – A Jones state in the local transverse basis, or a complex Cartesian
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>wavelength</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Positive, finite vacuum wavelength with explicit length units.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>incident_direction</strong> (<em>array_like</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Real Cartesian unit 3-vector in laboratory coordinates. Defaults to
+positive z. Values must be unitless; no automatic normalization occurs.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>polarization</strong> (<a class="reference internal" href="#bornsim.polarization.PolarizationState" title="bornsim.polarization.PolarizationState"><em>PolarizationState</em></a><em> or </em><em>array_like</em><em>, </em><em>optional</em>)</p></td>
+<td><p>A Jones state in the local transverse basis, or a complex Cartesian
 unit electric-field 3-vector perpendicular to
 incident_direction. Real vectors describe linear polarization; complex
 vectors allow circular and elliptical polarization. Omit for an equal
 incoherent mixture of two orthogonal transverse linear polarizations.
-Vectors are copied into immutable storage. Use exp(-i omega t).</p></li>
-</ul>
+Vectors are copied into immutable storage. Use exp(-i omega t).</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <p class="rubric">Notes</p>
@@ -853,16 +1031,28 @@ incoherent transverse modes.</p>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">PolarizationState</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">angle</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">jones_vector</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/polarization.html#PolarizationState"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.polarization.PolarizationState" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Define linear polarization by angle or a general pure Jones state.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>angle</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em>, </em><em>optional</em>) – Linear polarization orientation with explicit angular units. Zero
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>angle</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em>, </em><em>optional</em>)</p></td>
+<td><p>Linear polarization orientation with explicit angular units. Zero
 aligns with the source’s first transverse basis vector; positive
-angles turn toward its second. Cannot be combined with jones_vector.</p></li>
-<li><p><strong>jones_vector</strong> (<em>array_like</em><em>, </em><em>optional</em>) – Two finite, complex, unitless electric-field components. Nonzero
+angles turn toward its second. Cannot be combined with jones_vector.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>jones_vector</strong> (<em>array_like</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Two finite, complex, unitless electric-field components. Nonzero
 vectors are normalized to unit incident intensity, retaining relative
-phase. Cannot be combined with angle. Supply exactly one argument.</p></li>
-</ul>
+phase. Cannot be combined with angle. Supply exactly one argument.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <p class="rubric">Notes</p>
@@ -900,12 +1090,24 @@ unpolarized illumination is selected by omitting Source.polarization.</p>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">Grid</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">shape</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spacing</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/grid.html#Grid"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.grid.Grid" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Define the spatial discretization once for generation and scattering.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>shape</strong> (<em>tuple</em><em> of </em><em>int</em>) – Three explicitly chosen voxel counts, each from 2 to 32.</p></li>
-<li><p><strong>spacing</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Positive, finite cubic voxel width, with its supplied length units. A spacing must be supplied.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>shape</strong> (<em>tuple</em><em> of </em><em>int</em>)</p></td>
+<td><p>Three explicitly chosen voxel counts, each from 2 to 32.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>spacing</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Positive, finite cubic voxel width, with its supplied length units. A spacing must be supplied.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <p>Use <a class="reference internal" href="#bornsim.grid.Grid.from_extent" title="bornsim.grid.Grid.from_extent"><code class="xref py py-meth docutils literal notranslate"><span class="pre">from_extent()</span></code></a> when the full physical voxel-box extent is known
@@ -919,13 +1121,25 @@ to the medium or volume, rather than the spatial grid.</p>
 <dt class="sig sig-object py" id="bornsim.grid.Grid.from_extent">
 <span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_extent</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">shape</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extent</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/grid.html#Grid.from_extent"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.grid.Grid.from_extent" title="Link to this definition">#</a></dt>
 <dd><p>Create an isotropic voxel grid from its full physical extent.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>shape</strong> (<em>tuple</em><em> of </em><em>int</em>) – Voxel counts along x, y, and z; each must be between 2 and 32.</p></li>
-<li><p><strong>extent</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Full voxel-box lengths along x, y, and z, with explicit length
-units. All three lengths must imply the same voxel spacing.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>shape</strong> (<em>tuple</em><em> of </em><em>int</em>)</p></td>
+<td><p>Voxel counts along x, y, and z; each must be between 2 and 32.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>extent</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Full voxel-box lengths along x, y, and z, with explicit length
+units. All three lengths must imply the same voxel spacing.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Grid with spacing derived from the first extent component.</p>
@@ -1021,13 +1235,25 @@ construct vectors from explicitly unit-bearing spherical coordinates.</p>
 angles are measured from positive x toward positive y and are periodic.
 Both inputs require explicit angular units. Broadcast coordinates are
 flattened in row-major order, preserving polar/azimuth grid ordering.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>polar_angles</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Polar angles in explicit angular units, in the inclusive range
-from zero to pi.</p></li>
-<li><p><strong>azimuth_angles</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Finite azimuth angles in explicit angular units.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>polar_angles</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Polar angles in explicit angular units, in the inclusive range
+from zero to pi.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>azimuth_angles</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Finite azimuth angles in explicit angular units.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Cartesian unit vectors in row-major broadcast order.</p>
@@ -1054,23 +1280,43 @@ from zero to pi.</p></li>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">AngularSampling</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">angles</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">end</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_points</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">polar_samples</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">32</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">azimuth_samples</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">8</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/sampling.html#AngularSampling"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.sampling.AngularSampling" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Configure directional plots and their solid-angle normalization.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>angles</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em>, </em><em>optional</em>) – One-dimensional output polar angles theta, from 0 to pi, with 1 to
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>angles</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em>, </em><em>optional</em>)</p></td>
+<td><p>One-dimensional output polar angles theta, from 0 to pi, with 1 to
 181 entries. Angular values require explicit units. Cannot be combined
-with start, end or n_points. Omit to generate an evenly spaced range.</p></li>
-<li><p><strong>start</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em>, </em><em>optional</em>) – Inclusive range endpoints between 0 and pi. Angular values require explicit units.
-Defaults are 0 and pi; descending ranges are supported.</p></li>
-<li><p><strong>end</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em>, </em><em>optional</em>) – Inclusive range endpoints between 0 and pi. Angular values require explicit units.
-Defaults are 0 and pi; descending ranges are supported.</p></li>
-<li><p><strong>n_points</strong> (<em>int</em><em>, </em><em>optional</em>) – Number of evenly spaced output angles, from 1 to 181. Default is 121.
-A single point samples start.</p></li>
-<li><p><strong>polar_samples</strong> (<em>int</em><em>, </em><em>optional</em>) – Gauss-Legendre integration nodes in cos(theta), from 16 to 128.
-Default is 32. These are independent of the output angles.</p></li>
-<li><p><strong>azimuth_samples</strong> (<em>int</em><em>, </em><em>optional</em>) – Uniform azimuth directions in [0, 2*pi), from 4 to 32. Default is 8.
-Used for both directional output and solid-angle integration.</p></li>
-</ul>
+with start, end or n_points. Omit to generate an evenly spaced range.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>start</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em>, </em><em>optional</em>)</p></td>
+<td><p>Inclusive range endpoints between 0 and pi. Angular values require explicit units.
+Defaults are 0 and pi; descending ranges are supported.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>end</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em>, </em><em>optional</em>)</p></td>
+<td><p>Inclusive range endpoints between 0 and pi. Angular values require explicit units.
+Defaults are 0 and pi; descending ranges are supported.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>n_points</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Number of evenly spaced output angles, from 1 to 181. Default is 121.
+A single point samples start.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>polar_samples</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Gauss-Legendre integration nodes in cos(theta), from 16 to 128.
+Default is 32. These are independent of the output angles.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>azimuth_samples</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Uniform azimuth directions in [0, 2*pi), from 4 to 32. Default is 8.
+Used for both directional output and solid-angle integration.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <p class="rubric">Notes</p>
@@ -1108,13 +1354,27 @@ Refine both quadratures independently of output plot resolution.</p>
 <dt class="sig sig-object py" id="bornsim.sampling.AngularSampling.check_work">
 <span class="sig-name descname"><span class="pre">check_work</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">order</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">realizations</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/sampling.html#AngularSampling.check_work"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.sampling.AngularSampling.check_work" title="Link to this definition">#</a></dt>
 <dd><p>Reject synchronous workloads above 100 million voxel-direction-orders.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Spatial grid used to estimate the number of voxel-direction pairs.</p></li>
-<li><p><strong>order</strong> (<em>int</em>) – Highest cumulative Born order in the requested calculation.</p></li>
-<li><p><strong>realizations</strong> (<em>int</em><em>, </em><em>optional</em>) – Number of independent volumes; defaults to 1.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Spatial grid used to estimate the number of voxel-direction pairs.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>order</strong> (<em>int</em>)</p></td>
+<td><p>Highest cumulative Born order in the requested calculation.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>realizations</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Number of independent volumes; defaults to 1.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Returns normally when the estimated workload is within the limit.</p>
@@ -1166,15 +1426,27 @@ Gauss-Legendre integration nodes, for each azimuth.</p>
 <dt class="sig sig-object py" id="bornsim.sampling.AngularSampling.summarize">
 <span class="sig-name descname"><span class="pre">summarize</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">result</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">incident_direction</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(0.0,</span> <span class="pre">0.0,</span> <span class="pre">1.0)</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/sampling.html#AngularSampling.summarize"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.sampling.AngularSampling.summarize" title="Link to this definition">#</a></dt>
 <dd><p>Reduce numeric Born data while retaining all directional intensities.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>incident_direction</strong> (<em>array_like</em><em>, </em><em>optional</em>) – Cartesian unit beam direction used for anisotropy and reduced
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>incident_direction</strong> (<em>array_like</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Cartesian unit beam direction used for anisotropy and reduced
 scattering moments. Defaults to positive z; output angles stay
-in laboratory coordinates.</p></li>
-<li><p><strong>result</strong> (<a class="reference internal" href="#bornsim.results.BornResult" title="bornsim.results.BornResult"><em>BornResult</em></a>) – Numeric Born amplitudes, cumulative differential data, and
-isolated-term differential data for one volume.</p></li>
-</ul>
+in laboratory coordinates.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>result</strong> (<a class="reference internal" href="#bornsim.results.BornResult" title="bornsim.results.BornResult"><em>BornResult</em></a>)</p></td>
+<td><p>Numeric Born amplitudes, cumulative differential data, and
+isolated-term differential data for one volume.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Numeric arrays with these keys: <code class="docutils literal notranslate"><span class="pre">mean</span></code> and <code class="docutils literal notranslate"><span class="pre">terms</span></code> have shape
@@ -1264,15 +1536,33 @@ limitations as other BornSim media.</p>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">PeriodicMedium</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">background_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">motif</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lattice_vectors</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">repetitions</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">overlap</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'replace'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/structured/periodic.html#PeriodicMedium"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.structured.periodic.PeriodicMedium" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#bornsim.medium.base.Medium" title="bornsim.medium.base.Medium"><code class="xref py py-class docutils literal notranslate"><span class="pre">Medium</span></code></a></p>
 <p>Repeat a motif on a centred finite lattice.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>background_refractive_index</strong> (<em>float</em>) – Uniform exterior refractive index.</p></li>
-<li><p><strong>motif</strong> (<em>tuple</em><em> of </em><em>geometry objects</em>) – Shapes relative to each lattice site; ordering defines overlap precedence.</p></li>
-<li><p><strong>lattice_vectors</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Three independent lattice vectors as rows of a (3, 3) length array.</p></li>
-<li><p><strong>repetitions</strong> (<em>tuple</em><em> of </em><em>int</em>) – Positive finite repetition counts along each lattice vector.</p></li>
-<li><p><strong>overlap</strong> (<em>str</em>) – StructuredMedium overlap policy. Geometry is clipped to the voxel box.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>background_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Uniform exterior refractive index.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>motif</strong> (<em>tuple</em><em> of </em><em>geometry objects</em>)</p></td>
+<td><p>Shapes relative to each lattice site; ordering defines overlap precedence.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>lattice_vectors</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Three independent lattice vectors as rows of a (3, 3) length array.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>repetitions</strong> (<em>tuple</em><em> of </em><em>int</em>)</p></td>
+<td><p>Positive finite repetition counts along each lattice vector.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>overlap</strong> (<em>str</em>)</p></td>
+<td><p>StructuredMedium overlap policy. Geometry is clipped to the voxel box.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <p class="rubric">Notes</p>
@@ -1322,13 +1612,25 @@ the array centre halfway between lattice sites.</p>
 <dt class="sig sig-object py" id="bornsim.medium.structured.periodic.PeriodicMedium.to_volume">
 <span class="sig-name descname"><span class="pre">to_volume</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/structured/periodic.html#PeriodicMedium.to_volume"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.structured.periodic.PeriodicMedium.to_volume" title="Link to this definition">#</a></dt>
 <dd><p>Voxelize centred copies, clipping geometry to the supplied grid.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit voxel grid.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>) – Accepted for the common Medium interface; this deterministic
-geometry does not use it.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit voxel grid.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Accepted for the common Medium interface; this deterministic
+geometry does not use it.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Voxelized finite lattice and geometry provenance.</p>
@@ -1347,16 +1649,36 @@ geometry does not use it.</p></li>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">CoreShellMedium</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">background_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">core_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shell_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">core_radius</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">outer_radius</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">centre</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/particles/core_shell.html#CoreShellMedium"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.particles.core_shell.CoreShellMedium" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#bornsim.medium.base.Medium" title="bornsim.medium.base.Medium"><code class="xref py py-class docutils literal notranslate"><span class="pre">Medium</span></code></a></p>
 <p>A concentric spherical core and shell in a uniform background.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>background_refractive_index</strong> (<em>float</em>) – Absolute real refractive indices.</p></li>
-<li><p><strong>core_refractive_index</strong> (<em>float</em>) – Absolute real refractive indices.</p></li>
-<li><p><strong>shell_refractive_index</strong> (<em>float</em>) – Absolute real refractive indices.</p></li>
-<li><p><strong>core_radius</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Positive length scalars with core_radius strictly below outer_radius.</p></li>
-<li><p><strong>outer_radius</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Positive length scalars with core_radius strictly below outer_radius.</p></li>
-<li><p><strong>centre</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Three-component particle position. Interfaces use voxel-centre sampling.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>background_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Absolute real refractive indices.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>core_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Absolute real refractive indices.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>shell_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Absolute real refractive indices.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>core_radius</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Positive length scalars with core_radius strictly below outer_radius.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>outer_radius</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Positive length scalars with core_radius strictly below outer_radius.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>centre</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Three-component particle position. Interfaces use voxel-centre sampling.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <dl class="py attribute">
@@ -1407,13 +1729,25 @@ geometry does not use it.</p></li>
 <dt class="sig sig-object py" id="bornsim.medium.particles.core_shell.CoreShellMedium.to_volume">
 <span class="sig-name descname"><span class="pre">to_volume</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/particles/core_shell.html#CoreShellMedium.to_volume"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.particles.core_shell.CoreShellMedium.to_volume" title="Link to this definition">#</a></dt>
 <dd><p>Sample the shell first and replace its interior with the core.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit voxel grid.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>) – Accepted for the common Medium interface; this deterministic
-particle does not use it.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit voxel grid.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Accepted for the common Medium interface; this deterministic
+particle does not use it.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Voxelized core-shell contrast and geometry provenance.</p>
@@ -1432,15 +1766,33 @@ particle does not use it.</p></li>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">EllipsoidMedium</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">background_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">particle_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">radii</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">centre</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rotation</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">((1.0,</span> <span class="pre">0.0,</span> <span class="pre">0.0),</span> <span class="pre">(0.0,</span> <span class="pre">1.0,</span> <span class="pre">0.0),</span> <span class="pre">(0.0,</span> <span class="pre">0.0,</span> <span class="pre">1.0))</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/particles/ellipsoid.html#EllipsoidMedium"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.particles.ellipsoid.EllipsoidMedium" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#bornsim.medium.base.Medium" title="bornsim.medium.base.Medium"><code class="xref py py-class docutils literal notranslate"><span class="pre">Medium</span></code></a></p>
 <p>A finite ellipsoidal particle with explicit semi-axes and orientation.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>background_refractive_index</strong> (<em>float</em>) – Absolute real refractive indices.</p></li>
-<li><p><strong>particle_refractive_index</strong> (<em>float</em>) – Absolute real refractive indices.</p></li>
-<li><p><strong>radii</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Three positive semi-axis lengths.</p></li>
-<li><p><strong>centre</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Three-component particle position.</p></li>
-<li><p><strong>rotation</strong> (<a class="reference internal" href="#bornsim.rotation.Rotation" title="bornsim.rotation.Rotation"><em>Rotation</em></a><em> or </em><em>array</em>) – Rotation mapping local semi-axes into global coordinates.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>background_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Absolute real refractive indices.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>particle_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Absolute real refractive indices.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>radii</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Three positive semi-axis lengths.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>centre</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Three-component particle position.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>rotation</strong> (<a class="reference internal" href="#bornsim.rotation.Rotation" title="bornsim.rotation.Rotation"><em>Rotation</em></a><em> or </em><em>array</em>)</p></td>
+<td><p>Rotation mapping local semi-axes into global coordinates.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <dl class="py attribute">
@@ -1486,13 +1838,25 @@ particle does not use it.</p></li>
 <dt class="sig sig-object py" id="bornsim.medium.particles.ellipsoid.EllipsoidMedium.to_volume">
 <span class="sig-name descname"><span class="pre">to_volume</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/particles/ellipsoid.html#EllipsoidMedium.to_volume"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.particles.ellipsoid.EllipsoidMedium.to_volume" title="Link to this definition">#</a></dt>
 <dd><p>Voxelize the oriented particle, clipping it to the supplied grid.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit voxel grid.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>) – Accepted for the common Medium interface; this deterministic
-particle does not use it.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit voxel grid.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Accepted for the common Medium interface; this deterministic
+particle does not use it.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Voxelized particle contrast and geometry provenance.</p>
@@ -1511,17 +1875,39 @@ particle does not use it.</p></li>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">CylinderMedium</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">background_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">particle_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">radius</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">height</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">centre</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">axis</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rotation</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">((1.0,</span> <span class="pre">0.0,</span> <span class="pre">0.0),</span> <span class="pre">(0.0,</span> <span class="pre">1.0,</span> <span class="pre">0.0),</span> <span class="pre">(0.0,</span> <span class="pre">0.0,</span> <span class="pre">1.0))</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/particles/cylinder.html#CylinderMedium"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.particles.cylinder.CylinderMedium" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="#bornsim.medium.base.Medium" title="bornsim.medium.base.Medium"><code class="xref py py-class docutils literal notranslate"><span class="pre">Medium</span></code></a></p>
 <p>A finite homogeneous cylinder in a uniform background.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>background_refractive_index</strong> (<em>float</em>) – Absolute real refractive indices.</p></li>
-<li><p><strong>particle_refractive_index</strong> (<em>float</em>) – Absolute real refractive indices.</p></li>
-<li><p><strong>radius</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Radius and full axial length of the cylinder.</p></li>
-<li><p><strong>height</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Radius and full axial length of the cylinder.</p></li>
-<li><p><strong>centre</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Three-component particle position.</p></li>
-<li><p><strong>axis</strong> (<em>int</em>) – Local cylinder axis: 0, 1, or 2 for x, y, or z.</p></li>
-<li><p><strong>rotation</strong> (<a class="reference internal" href="#bornsim.rotation.Rotation" title="bornsim.rotation.Rotation"><em>Rotation</em></a><em> or </em><em>array</em>) – Rotation mapping local cylinder coordinates into global coordinates.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>background_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Absolute real refractive indices.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>particle_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Absolute real refractive indices.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>radius</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Radius and full axial length of the cylinder.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>height</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Radius and full axial length of the cylinder.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>centre</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Three-component particle position.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>axis</strong> (<em>int</em>)</p></td>
+<td><p>Local cylinder axis: 0, 1, or 2 for x, y, or z.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>rotation</strong> (<a class="reference internal" href="#bornsim.rotation.Rotation" title="bornsim.rotation.Rotation"><em>Rotation</em></a><em> or </em><em>array</em>)</p></td>
+<td><p>Rotation mapping local cylinder coordinates into global coordinates.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 </dl>
 <p class="rubric">Notes</p>
@@ -1581,13 +1967,25 @@ include conducting boundary conditions, complex permittivity, or currents.</p>
 <dt class="sig sig-object py" id="bornsim.medium.particles.cylinder.CylinderMedium.to_volume">
 <span class="sig-name descname"><span class="pre">to_volume</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/particles/cylinder.html#CylinderMedium.to_volume"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.particles.cylinder.CylinderMedium.to_volume" title="Link to this definition">#</a></dt>
 <dd><p>Voxelize the finite cylinder on the supplied grid.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit voxel grid.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>) – Accepted for the common Medium interface; this deterministic
-particle does not use it.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit voxel grid.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Accepted for the common Medium interface; this deterministic
+particle does not use it.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Voxelized cylinder contrast and geometry provenance.</p>
@@ -1618,13 +2016,27 @@ propagation retains <code class="docutils literal notranslate"><span class="pre"
 <p>StructuredMedium accepts exactly one of a positive uniform <code class="docutils literal notranslate"><span class="pre">refractive_index</span></code>
 or a RandomFieldMedium supplied as <code class="docutils literal notranslate"><span class="pre">medium</span></code>. Statistical media describe
 homogeneous distributions; use StructuredMedium to compose material.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>refractive_index</strong> (<em>float</em><em> or </em><em>None</em><em>, </em><em>optional</em>) – Plain positive dimensionless background refractive index.</p></li>
-<li><p><strong>medium</strong> (<a class="reference internal" href="#bornsim.medium.random_medium.RandomFieldMedium" title="bornsim.medium.random_medium.RandomFieldMedium"><em>RandomFieldMedium</em></a><em> or </em><em>None</em><em>, </em><em>optional</em>) – Statistical medium that defines the random background.</p></li>
-<li><p><strong>material</strong> (<a class="reference internal" href="#bornsim.material.Material" title="bornsim.material.Material"><em>Material</em></a><em> or </em><em>None</em><em>, </em><em>optional</em>) – Material supplying refractive index and extinction coefficient.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>refractive_index</strong> (<em>float</em><em> or </em><em>None</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Plain positive dimensionless background refractive index.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>medium</strong> (<a class="reference internal" href="#bornsim.medium.random_medium.RandomFieldMedium" title="bornsim.medium.random_medium.RandomFieldMedium"><em>RandomFieldMedium</em></a><em> or </em><em>None</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Statistical medium that defines the random background.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>material</strong> (<a class="reference internal" href="#bornsim.material.Material" title="bornsim.material.Material"><em>Material</em></a><em> or </em><em>None</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Material supplying refractive index and extinction coefficient.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>The abstract base does not configure state.</p>
@@ -1699,12 +2111,24 @@ geometry. Generation seeds and grids belong to individual volumes.</p>
 <dt class="sig sig-object py" id="bornsim.medium.base.Medium.to_volume">
 <span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">to_volume</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/base.html#Medium.to_volume"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.base.Medium.to_volume" title="Link to this definition">#</a></dt>
 <dd><p>Voxelize or sample this medium on an explicit Grid.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit spatial discretization.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>) – Seed controlling random realization generation.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit spatial discretization.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Seed controlling random realization generation.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Sampled refractive-index contrast and its metadata.</p>
@@ -1793,12 +2217,24 @@ length units. Each realization records its medium and generation seed.</p>
 <dt class="sig sig-object py" id="bornsim.medium.random_spheres.RandomSphereMedium.sphere_centers">
 <span class="sig-name descname"><span class="pre">sphere_centers</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/particles/spheres.html#RandomSphereMedium.sphere_centers"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.random_spheres.RandomSphereMedium.sphere_centers" title="Link to this definition">#</a></dt>
 <dd><p>Generate nonoverlapping sphere centres for one seed.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Finite voxel domain that must contain every sphere.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>) – Nonnegative 32-bit generation seed.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Finite voxel domain that must contain every sphere.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Nonnegative 32-bit generation seed.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Sphere centres in the grid’s length units, shape
@@ -1827,12 +2263,24 @@ length units. Each realization records its medium and generation seed.</p>
 <dt class="sig sig-object py" id="bornsim.medium.random_spheres.RandomSphereMedium.to_volume">
 <span class="sig-name descname"><span class="pre">to_volume</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/medium/particles/spheres.html#RandomSphereMedium.to_volume"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.medium.random_spheres.RandomSphereMedium.to_volume" title="Link to this definition">#</a></dt>
 <dd><p>Sample the sphere material at voxel centres on an explicit grid.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit voxel grid.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>) – Seed determining the sphere centres.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit voxel grid.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Seed determining the sphere centres.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Sampled refractive-index contrast with placement provenance.</p>
@@ -2006,12 +2454,24 @@ its first half. Expected point variance is normalized; individual samples
 are never recentered or rescaled. Grid resolution and synthesis-box size
 can alter sampled covariance. The seed defaults to zero and remains explicit
 in the generated volume’s provenance.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit cubic voxel grid.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>) – Nonnegative 32-bit seed for the random realization.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit cubic voxel grid.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Nonnegative 32-bit seed for the random realization.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Sampled refractive-index contrast and generation metadata.</p>
@@ -2302,16 +2762,36 @@ full thickness instead of its local lower and upper bounds.</p>
 <dt class="sig sig-object py" id="bornsim.geometry.Layer.from_center_and_thickness">
 <span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_center_and_thickness</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">thickness</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">centre</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">refractive_index</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">material</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">axis</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rotation</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">((1.0,</span> <span class="pre">0.0,</span> <span class="pre">0.0),</span> <span class="pre">(0.0,</span> <span class="pre">1.0,</span> <span class="pre">0.0),</span> <span class="pre">(0.0,</span> <span class="pre">0.0,</span> <span class="pre">1.0))</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/geometry.html#Layer.from_center_and_thickness"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.geometry.Layer.from_center_and_thickness" title="Link to this definition">#</a></dt>
 <dd><p>Create a slab from its centre and full thickness along <code class="docutils literal notranslate"><span class="pre">axis</span></code>.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>thickness</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Positive full slab thickness with explicit length units.</p></li>
-<li><p><strong>centre</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Global centre position with shape <code class="docutils literal notranslate"><span class="pre">(3,)</span></code> and length units.</p></li>
-<li><p><strong>refractive_index</strong> (<em>float</em><em> or </em><em>None</em><em>, </em><em>default=None</em>) – Plain positive refractive index, unless <code class="docutils literal notranslate"><span class="pre">material</span></code> is supplied.</p></li>
-<li><p><strong>material</strong> (<a class="reference internal" href="#bornsim.material.Material" title="bornsim.material.Material"><em>Material</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>) – Material assigned to the slab.</p></li>
-<li><p><strong>axis</strong> (<em>int</em><em>, </em><em>default=2</em>) – Local normal axis, where 0, 1, and 2 denote x, y, and z.</p></li>
-<li><p><strong>rotation</strong> (<a class="reference internal" href="#bornsim.rotation.Rotation" title="bornsim.rotation.Rotation"><em>Rotation</em></a><em>, </em><em>array_like</em><em>, or </em><a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Optional proper orientation of the local axes.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>thickness</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Positive full slab thickness with explicit length units.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>centre</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Global centre position with shape <code class="docutils literal notranslate"><span class="pre">(3,)</span></code> and length units.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>refractive_index</strong> (<em>float</em><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Plain positive refractive index, unless <code class="docutils literal notranslate"><span class="pre">material</span></code> is supplied.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>material</strong> (<a class="reference internal" href="#bornsim.material.Material" title="bornsim.material.Material"><em>Material</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Material assigned to the slab.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>axis</strong> (<em>int</em><em>, </em><em>default=2</em>)</p></td>
+<td><p>Local normal axis, where 0, 1, and 2 denote x, y, and z.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>rotation</strong> (<a class="reference internal" href="#bornsim.rotation.Rotation" title="bornsim.rotation.Rotation"><em>Rotation</em></a><em>, </em><em>array_like</em><em>, or </em><a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Optional proper orientation of the local axes.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Slab with bounds at plus and minus half the requested thickness.</p>
@@ -2574,17 +3054,35 @@ refractive indices rather than fluctuations from the background.</p>
 <dt class="sig sig-object py" id="bornsim.volume.Volume.from_refractive_index">
 <span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_refractive_index</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">background_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">medium</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">seed</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/volume.html#Volume.from_refractive_index"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.volume.Volume.from_refractive_index" title="Link to this definition">#</a></dt>
 <dd><p>Construct a volume from an absolute refractive-index field.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>refractive_index</strong> (<em>array_like</em>) – Plain numerical absolute refractive indices, with shape
-<code class="docutils literal notranslate"><span class="pre">grid.shape</span></code>. Values must not carry units.</p></li>
-<li><p><strong>background_refractive_index</strong> (<em>float</em>) – Positive, unitless reference refractive index.</p></li>
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit spatial grid matching the field shape.</p></li>
-<li><p><strong>medium</strong> (<a class="reference internal" href="#bornsim.medium.base.Medium" title="bornsim.medium.base.Medium"><em>Medium</em></a><em>, </em><em>optional</em>) – Medium metadata associated with generation. Must be supplied
-together with <code class="docutils literal notranslate"><span class="pre">seed</span></code>.</p></li>
-<li><p><strong>seed</strong> (<em>int</em><em>, </em><em>optional</em>) – Generation seed, supplied together with <code class="docutils literal notranslate"><span class="pre">medium</span></code>.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>refractive_index</strong> (<em>array_like</em>)</p></td>
+<td><p>Plain numerical absolute refractive indices, with shape
+<code class="docutils literal notranslate"><span class="pre">grid.shape</span></code>. Values must not carry units.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>background_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Positive, unitless reference refractive index.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit spatial grid matching the field shape.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>medium</strong> (<a class="reference internal" href="#bornsim.medium.base.Medium" title="bornsim.medium.base.Medium"><em>Medium</em></a><em>, </em><em>optional</em>)</p></td>
+<td><p>Medium metadata associated with generation. Must be supplied
+together with <code class="docutils literal notranslate"><span class="pre">seed</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>seed</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Generation seed, supplied together with <code class="docutils literal notranslate"><span class="pre">medium</span></code>.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Immutable volume storing the field as
@@ -2632,28 +3130,50 @@ volume has no associated medium.</p>
 <dt class="sig sig-object py" id="bornsim.volume.Volume.plot_3d">
 <span class="sig-name descname"><span class="pre">plot_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">backend</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'plotly'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">field</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'delta_refractive_index'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">length_unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'nanometer'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">surface_count</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">8</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opacity</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opacity_scale</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'uniform'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/volume.html#Volume.plot_3d"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.volume.Volume.plot_3d" title="Link to this definition">#</a></dt>
 <dd><p>Build a three-dimensional figure of the finite voxel medium.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>backend</strong> (<em>{'plotly'}</em><em>, </em><em>optional</em>) – Plotly is the only supported 3D backend. Default is ‘plotly’.</p></li>
-<li><p><strong>mode</strong> (<em>str</em><em>, </em><em>optional</em>) – Choose ‘volume’ (default) or ‘isosurface’. Uniform fields are rendered as
-volume data; an isosurface cannot be generated from a uniform field.</p></li>
-<li><p><strong>field</strong> (<em>{'delta_refractive_index'</em><em>, </em><em>'refractive_index'</em><em>, </em><em>'permittivity'}</em><em>, </em><em>optional</em>) – Scalar field to display, default refractive index fluctuation. ‘refractive_index’ displays
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>backend</strong> (<em>{'plotly'}</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Plotly is the only supported 3D backend. Default is ‘plotly’.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>mode</strong> (<em>str</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Choose ‘volume’ (default) or ‘isosurface’. Uniform fields are rendered as
+volume data; an isosurface cannot be generated from a uniform field.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>field</strong> (<em>{'delta_refractive_index'</em><em>, </em><em>'refractive_index'</em><em>, </em><em>'permittivity'}</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Scalar field to display, default refractive index fluctuation. ‘refractive_index’ displays
 n0 + delta_refractive_index; ‘permittivity’ displays the solver’s linearized
-relative permittivity n0**2 + 2*n0*delta_refractive_index, not (n0+delta_refractive_index)**2.</p></li>
-<li><p><strong>length_unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Spatial display unit, default ‘nanometer’. Stored SI data is unchanged.</p></li>
-<li><p><strong>surface_count</strong> (<em>int</em><em>, </em><em>optional</em>) – Number of contours, from 1 to 32; default 8. More surfaces increase
+relative permittivity n0**2 + 2*n0*delta_refractive_index, not (n0+delta_refractive_index)**2.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>length_unit</strong> (<em>str</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Spatial display unit, default ‘nanometer’. Stored SI data is unchanged.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>surface_count</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Number of contours, from 1 to 32; default 8. More surfaces increase
 browser rendering cost. Used only by Plotly volume and isosurface modes.
-An interactive density slider adjusts this display setting.</p></li>
-<li><p><strong>opacity</strong> (<em>float</em><em>, </em><em>optional</em>) – Initial surface opacity in (0, 1]. Default is 0.12 for volumes
+An interactive density slider adjusts this display setting.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>opacity</strong> (<em>float</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Initial surface opacity in (0, 1]. Default is 0.12 for volumes
 and 0.5 for isosurfaces. Plotly volumes
-include an opacity slider, with zero available to hide the field.</p></li>
-<li><p><strong>opacity_scale</strong> (<em>{'uniform'</em><em>, </em><em>'increasing'}</em><em>, </em><em>optional</em>) – Default ‘uniform’ gives all contours the same opacity. ‘increasing’
+include an opacity slider, with zero available to hide the field.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>opacity_scale</strong> (<em>{'uniform'</em><em>, </em><em>'increasing'}</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Default ‘uniform’ gives all contours the same opacity. ‘increasing’
 is available only for Plotly volume mode and scales opacity from
 zero at the lowest displayed contour to <code class="docutils literal notranslate"><span class="pre">opacity</span></code> at the highest.
 Use field=’refractive_index’ to emphasize high refractive index, rather than
-the magnitude of positive and negative fluctuations.</p></li>
-</ul>
+the magnitude of positive and negative fluctuations.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p><strong>figure</strong> – Call figure.show() to display or figure.write_html() to export.
@@ -2783,16 +3303,32 @@ consecutive seeds starting at zero. Deterministic structures use solve.</p>
 Standard errors quantify realization uncertainty, not discretization or
 finite-size error. One realization has unknown (NaN) uncertainty. Integrated
 coefficients are finite-sample cross sections divided by voxel-box volume.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>medium</strong> (<a class="reference internal" href="#bornsim.medium.base.Medium" title="bornsim.medium.base.Medium"><em>Medium</em></a>) – Medium sampled independently for each realization.</p></li>
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Explicit finite voxel domain.</p></li>
-<li><p><strong>sampling</strong> (<a class="reference internal" href="#bornsim.sampling.AngularSampling" title="bornsim.sampling.AngularSampling"><em>AngularSampling</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>) – Observation grid and integration quadrature; defaults to the solver’s
-configured sampling.</p></li>
-<li><p><strong>ensemble_sampling</strong> (<a class="reference internal" href="#bornsim.ensemble_sampling.EnsembleSampling" title="bornsim.ensemble_sampling.EnsembleSampling"><em>EnsembleSampling</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>) – Ordered random seeds and realization count; defaults to four seeds
-beginning at zero.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>medium</strong> (<a class="reference internal" href="#bornsim.medium.base.Medium" title="bornsim.medium.base.Medium"><em>Medium</em></a>)</p></td>
+<td><p>Medium sampled independently for each realization.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Explicit finite voxel domain.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>sampling</strong> (<a class="reference internal" href="#bornsim.sampling.AngularSampling" title="bornsim.sampling.AngularSampling"><em>AngularSampling</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Observation grid and integration quadrature; defaults to the solver’s
+configured sampling.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>ensemble_sampling</strong> (<a class="reference internal" href="#bornsim.ensemble_sampling.EnsembleSampling" title="bornsim.ensemble_sampling.EnsembleSampling"><em>EnsembleSampling</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Ordered random seeds and realization count; defaults to four seeds
+beginning at zero.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Ensemble mean intensities, uncertainty estimates, and diagnostics.</p>
@@ -2826,13 +3362,25 @@ beginning at zero.</p></li>
 <p>Pass AngularSampling for solid-angle integration, or Directions for an
 unnormalized set of observation directions. The target is an explicit
 voxelized Volume; random statistics use ensemble instead.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>target</strong> (<a class="reference internal" href="#bornsim.volume.Volume" title="bornsim.volume.Volume"><em>Volume</em></a>) – Voxelized finite scattering sample.</p></li>
-<li><p><strong>sampling</strong> (<a class="reference internal" href="#bornsim.sampling.AngularSampling" title="bornsim.sampling.AngularSampling"><em>AngularSampling</em></a><em>, </em><a class="reference internal" href="#bornsim.directions.Directions" title="bornsim.directions.Directions"><em>Directions</em></a><em>, or </em><em>None</em><em>, </em><em>default=None</em>) – Angular integration grid or explicit Cartesian observation vectors.
-None uses the solver’s configured angular sampling.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>target</strong> (<a class="reference internal" href="#bornsim.volume.Volume" title="bornsim.volume.Volume"><em>Volume</em></a>)</p></td>
+<td><p>Voxelized finite scattering sample.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>sampling</strong> (<a class="reference internal" href="#bornsim.sampling.AngularSampling" title="bornsim.sampling.AngularSampling"><em>AngularSampling</em></a><em>, </em><a class="reference internal" href="#bornsim.directions.Directions" title="bornsim.directions.Directions"><em>Directions</em></a><em>, or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Angular integration grid or explicit Cartesian observation vectors.
+None uses the solver’s configured angular sampling.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Numerical Born scattering data and available diagnostics.</p>
@@ -2857,14 +3405,28 @@ Default angles span 0 to pi with 121 samples. Cut amplitudes and
 intensities retain every requested direction. A cut alone cannot
 determine a solid-angle integral; integrated coefficients and normalized
 phase functions are unavailable.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>target</strong> (<a class="reference internal" href="#bornsim.volume.Volume" title="bornsim.volume.Volume"><em>Volume</em></a>) – Voxelized finite scattering sample.</p></li>
-<li><p><strong>angles</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>) – Polar angles with explicit angular units; defaults to 121 samples
-spanning zero to pi.</p></li>
-<li><p><strong>directions</strong> (<a class="reference internal" href="#bornsim.directions.Directions" title="bornsim.directions.Directions"><em>Directions</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>) – Explicit Cartesian observations. Supply instead of <code class="docutils literal notranslate"><span class="pre">angles</span></code>.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>target</strong> (<a class="reference internal" href="#bornsim.volume.Volume" title="bornsim.volume.Volume"><em>Volume</em></a>)</p></td>
+<td><p>Voxelized finite scattering sample.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>angles</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Polar angles with explicit angular units; defaults to 121 samples
+spanning zero to pi.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>directions</strong> (<a class="reference internal" href="#bornsim.directions.Directions" title="bornsim.directions.Directions"><em>Directions</em></a><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Explicit Cartesian observations. Supply instead of <code class="docutils literal notranslate"><span class="pre">angles</span></code>.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Unnormalized scattering data for the requested cut.</p>
@@ -3244,12 +3806,24 @@ inconsistent, or result validation fails.</p></li>
 <dt class="sig sig-object py" id="bornsim.results.Result.meridian">
 <span class="sig-name descname"><span class="pre">meridian</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">azimuth</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">method</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'exact'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/results.html#Result.meridian"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.results.Result.meridian" title="Link to this definition">#</a></dt>
 <dd><p>Select one sampled azimuth from full data without interpolation.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>azimuth</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Requested scalar azimuth with explicit angular units.</p></li>
-<li><p><strong>method</strong> (<em>{'exact'</em><em>, </em><em>'nearest'}</em><em>, </em><em>default='exact'</em>) – Require a matching sample or select the closest sample.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>azimuth</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Requested scalar azimuth with explicit angular units.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>method</strong> (<em>{'exact'</em><em>, </em><em>'nearest'}</em><em>, </em><em>default='exact'</em>)</p></td>
+<td><p>Require a matching sample or select the closest sample.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Selected meridian data, available independently of the Result wrapper.</p>
@@ -3316,16 +3890,32 @@ Every order uses its own full solid-angle scattering coefficient.</p>
 <dt class="sig sig-object py" id="bornsim.results.Result.plot">
 <span class="sig-name descname"><span class="pre">plot</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">terms</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">log_y</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">title</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">azimuth</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/results.html#Result.plot"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.results.Result.plot" title="Link to this definition">#</a></dt>
 <dd><p>Build a Matplotlib figure of differential scattering curves.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>terms</strong> (<em>bool</em><em>, </em><em>optional</em>) – Plot isolated numerical terms instead of cumulative curves. Default is
-False. Isolated terms omit interference and ensemble error bars.</p></li>
-<li><p><strong>log_y</strong> (<em>bool</em><em>, </em><em>optional</em>) – Use a logarithmic scattering axis. Default is False.</p></li>
-<li><p><strong>azimuth</strong> (<em>int</em><em>, </em><em>optional</em>) – Index of the sampled meridian; default zero. Use azimuth_average()
-explicitly to plot averaged intensities.</p></li>
-<li><p><strong>title</strong> (<em>str</em><em>, </em><em>optional</em>) – Override the default title.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>terms</strong> (<em>bool</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Plot isolated numerical terms instead of cumulative curves. Default is
+False. Isolated terms omit interference and ensemble error bars.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>log_y</strong> (<em>bool</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Use a logarithmic scattering axis. Default is False.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>azimuth</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Index of the sampled meridian; default zero. Use azimuth_average()
+explicitly to plot averaged intensities.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>title</strong> (<em>str</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Override the default title.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p><strong>figure</strong> – Figure with angles in degrees and scattering in m^-1 sr^-1. Explicit
@@ -3352,19 +3942,39 @@ phase function.</p>
 <dt class="sig sig-object py" id="bornsim.results.Result.plot_cross_section">
 <span class="sig-name descname"><span class="pre">plot_cross_section</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">volume</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">area_unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'nanometer**2'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">terms</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">log_y</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">title</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">azimuth</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/results.html#Result.plot_cross_section"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.results.Result.plot_cross_section" title="Link to this definition">#</a></dt>
 <dd><p>Build differential cross-section curves for a finite sample.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>volume</strong> (<a class="reference internal" href="#bornsim.volume.Volume" title="bornsim.volume.Volume"><em>Volume</em></a><em>, </em><em>optional</em>) – Optional sample. Normally the recorded sample_volume
-supplies the conversion without retaining the input voxel field.</p></li>
-<li><p><strong>area_unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Display area unit; default ‘nanometer**2’.</p></li>
-<li><p><strong>terms</strong> (<em>bool</em><em>, </em><em>optional</em>) – Show isolated terms, which omit interference and sampling error
-bars, instead of cumulative coherent curves. Default False.</p></li>
-<li><p><strong>log_y</strong> (<em>bool</em><em>, </em><em>optional</em>) – Use a logarithmic scattering axis. Default False.</p></li>
-<li><p><strong>azimuth</strong> (<em>int</em><em>, </em><em>optional</em>) – Index of the sampled meridian; default zero. Use azimuth_average()
-explicitly to plot averaged intensities.</p></li>
-<li><p><strong>title</strong> (<em>str</em><em>, </em><em>optional</em>) – Override the default title.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>volume</strong> (<a class="reference internal" href="#bornsim.volume.Volume" title="bornsim.volume.Volume"><em>Volume</em></a><em>, </em><em>optional</em>)</p></td>
+<td><p>Optional sample. Normally the recorded sample_volume
+supplies the conversion without retaining the input voxel field.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>area_unit</strong> (<em>str</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Display area unit; default ‘nanometer**2’.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>terms</strong> (<em>bool</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Show isolated terms, which omit interference and sampling error
+bars, instead of cumulative coherent curves. Default False.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>log_y</strong> (<em>bool</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Use a logarithmic scattering axis. Default False.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>azimuth</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Index of the sampled meridian; default zero. Use azimuth_average()
+explicitly to plot averaged intensities.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>title</strong> (<em>str</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Override the default title.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p><strong>figure</strong> – Angle or direction curves, with ensemble standard errors scaled
@@ -3687,12 +4297,24 @@ the same shape as <code class="docutils literal notranslate"><span class="pre">d
 within <code class="docutils literal notranslate"><span class="pre">1e-10</span></code> radians; <code class="docutils literal notranslate"><span class="pre">nearest</span></code> selects the closest sample. No
 interpolation or averaging is performed. The selected angle is stored
 in <code class="docutils literal notranslate"><span class="pre">meridian_azimuth</span></code>.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>azimuth</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Requested azimuth with explicit angular units; must be scalar and finite.</p></li>
-<li><p><strong>method</strong> (<em>{'exact'</em><em>, </em><em>'nearest'}</em><em>, </em><em>default='exact'</em>) – Whether to require a sampled angle or select its nearest sample.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>azimuth</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Requested azimuth with explicit angular units; must be scalar and finite.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>method</strong> (<em>{'exact'</em><em>, </em><em>'nearest'}</em><em>, </em><em>default='exact'</em>)</p></td>
+<td><p>Whether to require a sampled angle or select its nearest sample.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Data for the selected meridian, with shape <code class="docutils literal notranslate"><span class="pre">(order,</span> <span class="pre">polar</span> <span class="pre">angle)</span></code>.</p>
@@ -3739,14 +4361,30 @@ or <code class="docutils literal notranslate"><span class="pre">method='exact'</
 <dt class="sig sig-object py" id="bornsim.angular_data.AngularData.plot">
 <span class="sig-name descname"><span class="pre">plot</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">terms</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">log_y</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">title</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">azimuth</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/angular_data.html#AngularData.plot"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.angular_data.AngularData.plot" title="Link to this definition">#</a></dt>
 <dd><p>Plot differential scattering on a meridian or averaged curve.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>terms</strong> (<em>bool</em><em>, </em><em>default=False</em>) – Plot isolated Born terms instead of cumulative intensities.</p></li>
-<li><p><strong>log_y</strong> (<em>bool</em><em>, </em><em>default=False</em>) – Use a logarithmic vertical axis.</p></li>
-<li><p><strong>title</strong> (<em>str</em><em> or </em><em>None</em><em>, </em><em>default=None</em>) – Optional custom figure title.</p></li>
-<li><p><strong>azimuth</strong> (<em>int</em><em>, </em><em>default=0</em>) – Sample index used when selecting a meridian from full angular data.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>terms</strong> (<em>bool</em><em>, </em><em>default=False</em>)</p></td>
+<td><p>Plot isolated Born terms instead of cumulative intensities.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>log_y</strong> (<em>bool</em><em>, </em><em>default=False</em>)</p></td>
+<td><p>Use a logarithmic vertical axis.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>title</strong> (<em>str</em><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Optional custom figure title.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>azimuth</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Sample index used when selecting a meridian from full angular data.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Figure containing the requested differential-scattering curves.</p>
@@ -3764,17 +4402,35 @@ or <code class="docutils literal notranslate"><span class="pre">method='exact'</
 <dt class="sig sig-object py" id="bornsim.angular_data.AngularData.plot_phase_function">
 <span class="sig-name descname"><span class="pre">plot_phase_function</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">view</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'3d'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">order</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">log_y</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">azimuth</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">backend</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/angular_data.html#AngularData.plot_phase_function"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.angular_data.AngularData.plot_phase_function" title="Link to this definition">#</a></dt>
 <dd><p>Plot normalized directional densities.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>view</strong> (<em>{'angular'</em><em>, </em><em>'polar'</em><em>, </em><em>'3d'}</em><em>, </em><em>default='3d'</em>) – Angular curve, polar curve, or directional 3D surface. The 3D view
-uses Plotly; 2D views use Matplotlib.</p></li>
-<li><p><strong>order</strong> (<em>int</em><em> or </em><em>None</em><em>, </em><em>default=None</em>) – One-based cumulative Born order. <code class="docutils literal notranslate"><span class="pre">None</span></code> plots all angular curves
-or the final available surface.</p></li>
-<li><p><strong>log_y</strong> (<em>bool</em><em>, </em><em>default=False</em>) – Use a logarithmic vertical axis; supported for the angular view.</p></li>
-<li><p><strong>azimuth</strong> (<em>int</em><em>, </em><em>default=0</em>) – Sample index used for angular and polar meridian views.</p></li>
-<li><p><strong>backend</strong> (<em>{'matplotlib'</em><em>, </em><em>'plotly'}</em><em> or </em><em>None</em><em>, </em><em>default=None</em>) – Rendering backend. Plotly is used for 3D; Matplotlib is used for 2D.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>view</strong> (<em>{'angular'</em><em>, </em><em>'polar'</em><em>, </em><em>'3d'}</em><em>, </em><em>default='3d'</em>)</p></td>
+<td><p>Angular curve, polar curve, or directional 3D surface. The 3D view
+uses Plotly; 2D views use Matplotlib.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>order</strong> (<em>int</em><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>One-based cumulative Born order. <code class="docutils literal notranslate"><span class="pre">None</span></code> plots all angular curves
+or the final available surface.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>log_y</strong> (<em>bool</em><em>, </em><em>default=False</em>)</p></td>
+<td><p>Use a logarithmic vertical axis; supported for the angular view.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>azimuth</strong> (<em>int</em><em>, </em><em>default=0</em>)</p></td>
+<td><p>Sample index used for angular and polar meridian views.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>backend</strong> (<em>{'matplotlib'</em><em>, </em><em>'plotly'}</em><em> or </em><em>None</em><em>, </em><em>default=None</em>)</p></td>
+<td><p>Rendering backend. Plotly is used for 3D; Matplotlib is used for 2D.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>Figure containing the selected phase-function view.</p>
@@ -3821,18 +4477,40 @@ incident-mode intensity average is evaluated.</p>
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">BornSeries</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">grid</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">background_refractive_index</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">wavelength</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">directions</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">order</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">incident_direction</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(0.0,</span> <span class="pre">0.0,</span> <span class="pre">1.0)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">polarization</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/bornsim/series.html#BornSeries"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.series.BornSeries" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Own the fixed geometry and propagation operator for numerical Born orders.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>) – Shared spatial configuration, also used by the input Volume.
-Required for generation and scattering.</p></li>
-<li><p><strong>background_refractive_index</strong> (<em>float</em>) – Positive uniform background refractive index, dimensionless.</p></li>
-<li><p><strong>wavelength</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>) – Positive vacuum wavelength; explicit length units are required.</p></li>
-<li><p><strong>directions</strong> (<a class="reference internal" href="#bornsim.directions.Directions" title="bornsim.directions.Directions"><em>Directions</em></a>) – Validated, immutable Cartesian unit observation vectors.</p></li>
-<li><p><strong>order</strong> (<em>int</em><em>, </em><em>optional</em>) – Highest cumulative Born order, from 1 to 12; default 3.</p></li>
-<li><p><strong>incident_direction</strong> (<em>array_like</em><em>, </em><em>optional</em>) – Cartesian unit propagation vector; defaults to positive z.</p></li>
-<li><p><strong>polarization</strong> (<em>array_like</em><em>, </em><em>optional</em>) – Complex transverse unit electric-field vector; omit for unpolarized light.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>grid</strong> (<a class="reference internal" href="#bornsim.grid.Grid" title="bornsim.grid.Grid"><em>Grid</em></a>)</p></td>
+<td><p>Shared spatial configuration, also used by the input Volume.
+Required for generation and scattering.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>background_refractive_index</strong> (<em>float</em>)</p></td>
+<td><p>Positive uniform background refractive index, dimensionless.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>wavelength</strong> (<a class="reference internal" href="#bornsim.units.Quantity" title="bornsim.units.Quantity"><em>Quantity</em></a>)</p></td>
+<td><p>Positive vacuum wavelength; explicit length units are required.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>directions</strong> (<a class="reference internal" href="#bornsim.directions.Directions" title="bornsim.directions.Directions"><em>Directions</em></a>)</p></td>
+<td><p>Validated, immutable Cartesian unit observation vectors.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>order</strong> (<em>int</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Highest cumulative Born order, from 1 to 12; default 3.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>incident_direction</strong> (<em>array_like</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Cartesian unit propagation vector; defaults to positive z.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>polarization</strong> (<em>array_like</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Complex transverse unit electric-field vector; omit for unpolarized light.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Variables<span class="colon">:</span></dt>
 <dd class="field-even"><p><strong>operator</strong> (<em>bornsim.green.GreenOperator</em>) – One open-boundary FFT Green operator reused for every compatible volume.</p>
@@ -4068,14 +4746,28 @@ Check spatial, angular, finite-size, and ensemble convergence separately.</p>
 <dt class="sig sig-object py" id="bornsim.units.validate_annotation">
 <span class="sig-name descname"><span class="pre">validate_annotation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">annotation</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/TypedUnit/helper.html#validate_annotation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.units.validate_annotation" title="Link to this definition">#</a></dt>
 <dd><p>Validate one value directly against a TypedUnit annotation.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>value</strong> (<em>Any</em>) – Value to validate.</p></li>
-<li><p><strong>annotation</strong> (<em>Any</em>) – Unit, no-unit, optional, collection, shape, or value-constraint
-annotation supported by <code class="xref py py-func docutils literal notranslate"><span class="pre">unit_validator()</span></code>.</p></li>
-<li><p><strong>name</strong> (<em>str</em>) – Name used in validation errors.</p></li>
-</ul>
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>value</strong> (<em>Any</em>)</p></td>
+<td><p>Value to validate.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>annotation</strong> (<em>Any</em>)</p></td>
+<td><p>Unit, no-unit, optional, collection, shape, or value-constraint
+annotation supported by <code class="xref py py-func docutils literal notranslate"><span class="pre">unit_validator()</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>name</strong> (<em>str</em>)</p></td>
+<td><p>Name used in validation errors.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>The value is validated without being modified.</p>
@@ -4096,25 +4788,51 @@ annotation supported by <code class="xref py py-func docutils literal notranslat
 <dt class="sig sig-object py" id="bornsim.units.validate_quantity">
 <span class="sig-name descname"><span class="pre">validate_quantity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">registry</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shape</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">scalar</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">positive</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">nonnegative</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">finite</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/TypedUnit/validation.html#validate_quantity"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#bornsim.units.validate_quantity" title="Link to this definition">#</a></dt>
 <dd><p>Validate a quantity’s registry, dimensions, shape, and magnitudes.</p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><ul class="simple">
-<li><p><strong>value</strong> (<em>pint.Quantity</em>) – Quantity to validate; it is not changed or replaced.</p></li>
-<li><p><strong>unit</strong> (<em>str</em>) – Unit compatible with the required dimensionality. Magnitudes are
-checked after conversion to this unit.</p></li>
-<li><p><strong>name</strong> (<em>str</em>) – Parameter name included in error messages.</p></li>
-<li><p><strong>registry</strong> (<em>pint.UnitRegistry</em><em> or </em><em>None</em><em>, </em><em>optional</em>) – If supplied, require a quantity created by this exact registry. None
-accepts quantities from any Pint registry. Default is None.</p></li>
-<li><p><strong>shape</strong> (<em>tuple</em><em> of </em><em>int</em><em> or </em><em>None</em><em>, </em><em>optional</em>) – Required magnitude shape. An empty tuple requires a scalar; None leaves
-the shape unrestricted. Default is None.</p></li>
-<li><p><strong>scalar</strong> (<em>bool</em><em> or </em><em>None</em><em>, </em><em>optional</em>) – Compatibility shorthand for <code class="docutils literal notranslate"><span class="pre">shape=()</span></code> when true. False leaves the
-shape unrestricted. Do not combine with a non-None <code class="docutils literal notranslate"><span class="pre">shape</span></code>.</p></li>
-<li><p><strong>positive</strong> (<em>bool</em><em>, </em><em>optional</em>) – Require every magnitude to be strictly positive. Default is False.</p></li>
-<li><p><strong>nonnegative</strong> (<em>bool</em><em>, </em><em>optional</em>) – Require every magnitude to be nonnegative. Default is False.</p></li>
-<li><p><strong>finite</strong> (<em>bool</em><em>, </em><em>optional</em>) – Require finite magnitudes. Default is True. Set False only when the
+<dd class="field-odd"><div class="pst-scrollable-table-container"><table class="api-fields api-parameters table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>value</strong> (<em>pint.Quantity</em>)</p></td>
+<td><p>Quantity to validate; it is not changed or replaced.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>unit</strong> (<em>str</em>)</p></td>
+<td><p>Unit compatible with the required dimensionality. Magnitudes are
+checked after conversion to this unit.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>name</strong> (<em>str</em>)</p></td>
+<td><p>Parameter name included in error messages.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>registry</strong> (<em>pint.UnitRegistry</em><em> or </em><em>None</em><em>, </em><em>optional</em>)</p></td>
+<td><p>If supplied, require a quantity created by this exact registry. None
+accepts quantities from any Pint registry. Default is None.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>shape</strong> (<em>tuple</em><em> of </em><em>int</em><em> or </em><em>None</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Required magnitude shape. An empty tuple requires a scalar; None leaves
+the shape unrestricted. Default is None.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>scalar</strong> (<em>bool</em><em> or </em><em>None</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Compatibility shorthand for <code class="docutils literal notranslate"><span class="pre">shape=()</span></code> when true. False leaves the
+shape unrestricted. Do not combine with a non-None <code class="docutils literal notranslate"><span class="pre">shape</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>positive</strong> (<em>bool</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Require every magnitude to be strictly positive. Default is False.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>nonnegative</strong> (<em>bool</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Require every magnitude to be nonnegative. Default is False.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>finite</strong> (<em>bool</em><em>, </em><em>optional</em>)</p></td>
+<td><p>Require finite magnitudes. Default is True. Set False only when the
 calling API deliberately permits non-finite sentinel values and checks
-them separately.</p></li>
-</ul>
+them separately.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
 </dd>
 <dt class="field-even">Returns<span class="colon">:</span></dt>
 <dd class="field-even"><p>The supplied quantity is preserved and no converted value is returned.</p>
@@ -4148,21 +4866,6 @@ Directions exposes the observation configuration’s immutable Cartesian array.<
               
               
               
-              
-                <footer class="prev-next-footer d-print-none">
-                  
-<div class="prev-next-area">
-    <a class="left-prev"
-       href="research.html"
-       title="previous page">
-      <i class="fa-solid fa-angle-left"></i>
-      <div class="prev-next-info">
-        <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Research uses</p>
-      </div>
-    </a>
-</div>
-                </footer>
               
             </div>
             
@@ -4529,31 +5232,6 @@ Directions exposes the observation configuration’s immutable Cartesian array.<
 </ul>
   </nav></div>
 
-  <div class="sidebar-secondary-item">
-
-  
-  <div class="tocsection editthispage">
-    <a href="https://github.com/MartinPdeS/BornSim/edit/v0.11.2/docs/source/api.rst">
-      <i class="fa-solid fa-pencil"></i>
-      
-      
-        
-          Edit on GitHub
-        
-      
-    </a>
-  </div>
-</div>
-
-  <div class="sidebar-secondary-item">
-
-  <div class="tocsection sourcelink">
-    <a href="_sources/api.rst.txt">
-      <i class="fa-solid fa-file-lines"></i> Show Source
-    </a>
-  </div>
-</div>
-
 </div></div>
               
             
@@ -4567,8 +5245,8 @@ Directions exposes the observation configuration’s immutable Cartesian array.<
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -4594,6 +5272,20 @@ Directions exposes the observation configuration’s immutable Cartesian array.<
       
     </div>
   
+  
+    <div class="footer-items__center">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright Martin Poinsinet de Sivry-Houle.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
   
   
 </div>
