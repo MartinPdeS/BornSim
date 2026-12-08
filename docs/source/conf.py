@@ -22,6 +22,7 @@ globals().update(
         author=author,
         repository=repository,
         logo="_static/logo.png",
+        logo_text="",
         favicon="_static/favicon.png",
         gallery_options={
             "examples_dirs": "../examples",

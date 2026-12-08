@@ -1,5 +1,16 @@
-BornSim documentation
-=====================
+.. title:: BornSim
+
+.. image:: _static/logo.png
+   :alt: BornSim — Born scattering simulations
+   :align: center
+   :width: 520px
+   :class: only-light
+
+.. image:: _static/logo-dark.png
+   :alt: BornSim — Born scattering simulations
+   :align: center
+   :width: 520px
+   :class: only-dark
 
 A Python package for vector Born scattering from random and structured
 refractive-index media.
