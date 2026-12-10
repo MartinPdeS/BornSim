@@ -76,6 +76,7 @@ An angular cut alone cannot provide this normalization.
 
    volume = medium.to_volume(grid=grid)
 
+   # %%
    volume_figure = volume.plot_3d(
        field="refractive_index",
    )
@@ -96,6 +97,7 @@ An angular cut alone cannot provide this normalization.
 
    phase_density = averaged.phase_function.to("1 / steradian").magnitude
 
+   # %%
    figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 
    for order in (1, 2, 3):
