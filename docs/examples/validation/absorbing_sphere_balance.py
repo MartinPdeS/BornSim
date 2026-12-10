@@ -54,6 +54,7 @@ absorption = result.absorption_cross_section.to("meter**2").magnitude
 
 orders = np.arange(1, 5)
 
+# %%
 figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 
 axes[0].plot(orders, extinction * 1e18, "o-", label="Forward optical theorem")

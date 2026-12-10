@@ -65,6 +65,7 @@ reference_averaged = reference.azimuth_average()
 
 angles = result.angles.to("degree").magnitude
 
+# %%
 figure, axes = plt.subplots(1, 2, figsize=(11, 4), layout="constrained")
 
 for index in range(4):
@@ -113,6 +114,7 @@ np.testing.assert_allclose(result.mu_a.magnitude[0], incident_limit.magnitude)
 
 np.testing.assert_array_equal(reference.mu_a.magnitude, np.zeros(4))
 
+# %%
 absorption_figure, absorption_axis = plt.subplots(layout="constrained")
 
 absorption_axis.plot(orders, result.mu_a.to("1 / meter").magnitude, "o-", label="Internal-field absorption")
@@ -129,6 +131,7 @@ absorption_axis.legend()
 
 plt.show()
 
+# %%
 for index, coefficient in enumerate(result.mu_a.to("1 / meter").magnitude, start=1):
     print(f"Through scattering order {index}: mu_a = {coefficient:.6g} m⁻¹")
 

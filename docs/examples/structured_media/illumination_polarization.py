@@ -40,6 +40,7 @@ grid = Grid(
 
 volume = medium.to_volume(grid=grid)
 
+# %%
 volume_figure = volume.plot_3d(
     field="refractive_index",
 )

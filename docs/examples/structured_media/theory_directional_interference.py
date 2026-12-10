@@ -146,6 +146,7 @@ plt.show()
 # Show one finite input sample with its physical spatial axes.
 preview_volume = volumes_by_arrangement["Centred sphere"]
 
+# %%
 medium_figure = preview_volume.plot_3d(
     backend="plotly",
     mode="volume",
@@ -163,6 +164,7 @@ if "--no-browser" not in sys.argv:
 # Show one finite input sample with its physical spatial axes.
 preview_volume = volumes_by_arrangement["Translated sphere"]
 
+# %%
 medium_figure = preview_volume.plot_3d(
     backend="plotly",
     mode="volume",
@@ -180,6 +182,7 @@ if "--no-browser" not in sys.argv:
 # Show one finite input sample with its physical spatial axes.
 preview_volume = volumes_by_arrangement["Nonoverlapping sphere pair"]
 
+# %%
 medium_figure = preview_volume.plot_3d(
     backend="plotly",
     mode="volume",

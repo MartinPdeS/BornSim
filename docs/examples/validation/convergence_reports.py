@@ -46,6 +46,7 @@ report = ConvergenceReport(results=tuple(order_results), labels=("Order 1", "Ord
 
 print(report.summary())
 
+# %%
 figure, axis = plt.subplots(layout="constrained")
 
 axis.semilogy([1, 2, 3, 4], order_results[-1].residual_norms.magnitude, "o-")

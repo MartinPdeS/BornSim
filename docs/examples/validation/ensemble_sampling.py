@@ -52,6 +52,7 @@ means = []
 
 errors = []
 
+# %%
 figure, axis = plt.subplots(layout="constrained")
 
 for count in counts:
@@ -125,6 +126,7 @@ preview_volume = medium.to_volume(
     seed=42,
 )
 
+# %%
 medium_figure = preview_volume.plot_3d(
     field="refractive_index",
 )

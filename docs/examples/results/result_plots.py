@@ -103,6 +103,7 @@ volume = medium.to_volume(
 
 numerical = solver.solve(target=volume)
 
+# %%
 numerical.plot_field_norms()
 
 plt.show()

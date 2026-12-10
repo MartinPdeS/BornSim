@@ -106,6 +106,7 @@ for count in azimuths:
 
     azimuth_error.append(abs(result.mu_s.to("1 / meter").magnitude[0] / reference_mu - 1))
 
+# %%
 figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 
 for axis, counts, errors, label in (
@@ -135,6 +136,7 @@ preview_volume = medium.to_volume(
     seed=42,
 )
 
+# %%
 medium_figure = preview_volume.plot_3d(
     field="refractive_index",
 )

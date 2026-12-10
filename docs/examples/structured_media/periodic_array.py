@@ -117,6 +117,7 @@ np.testing.assert_allclose(
     rtol=1e-12,
 )
 
+# %%
 figure, axis = plt.subplots(figsize=(7, 4), layout="constrained")
 
 axis.plot(angles.to("degree").magnitude, array_cross_section.magnitude[-1], label="Coherent three-sphere array")

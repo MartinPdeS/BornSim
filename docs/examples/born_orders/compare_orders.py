@@ -52,6 +52,7 @@ result = ensemble_solver.ensemble(
 for index, coefficient in enumerate(result.mu_s.to("1 / meter").magnitude, start=1):
     print(f"Through order {index}: effective μs = {coefficient:.5g} m⁻¹")
 
+# %%
 result.plot()
 
 plt.show()
@@ -77,6 +78,7 @@ preview_volume = medium.to_volume(
     seed=42,
 )
 
+# %%
 medium_figure = preview_volume.plot_3d(
     field="refractive_index",
 )

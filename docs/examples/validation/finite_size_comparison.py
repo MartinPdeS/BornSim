@@ -40,6 +40,7 @@ sampling = AngularSampling(
     azimuth_samples=8,
 )
 
+# %%
 figure, axis = plt.subplots(layout="constrained")
 
 for cells in (4, 8, 12):
@@ -96,6 +97,7 @@ preview_volume = medium.to_volume(
     seed=42,
 )
 
+# %%
 medium_figure = preview_volume.plot_3d(
     field="refractive_index",
 )

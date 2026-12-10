@@ -38,6 +38,7 @@ result = solver.ensemble(
 
 averaged = result.azimuth_average()
 
+# %%
 figure, axis = plt.subplots(layout="constrained")
 
 for label, data in (
@@ -53,6 +54,7 @@ axis.legend()
 
 plt.show()
 
+# %%
 absorption_figure, absorption_axis = plt.subplots(layout="constrained")
 
 absorption_axis.errorbar(
