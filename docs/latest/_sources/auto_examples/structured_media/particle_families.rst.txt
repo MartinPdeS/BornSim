@@ -79,11 +79,22 @@ The core replaces the shell inside core_radius; both refractive indices
 are absolute values relative to the same uniform exterior. The shell is
 sampled at voxel centres, so its thickness must be resolved by the grid.
 
-.. GENERATED FROM PYTHON SOURCE LINES 51-64
+.. GENERATED FROM PYTHON SOURCE LINES 51-53
 
 .. code-block:: Python
 
     core_shell_volume = core_shell.to_volume(grid=grid)
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 54-65
+
+.. code-block:: Python
 
     core_shell_figure = core_shell_volume.plot_3d(
         backend="plotly",
@@ -107,18 +118,29 @@ sampled at voxel centres, so its thickness must be resolved by the grid.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 65-69
+.. GENERATED FROM PYTHON SOURCE LINES 66-70
 
 Inspect an oriented ellipsoid
 -----------------------------
 Rotation maps the local semi-axes to world coordinates. Here the long axis
 is tilted about y; no voxel-array rotation or interpolation is performed.
 
-.. GENERATED FROM PYTHON SOURCE LINES 69-82
+.. GENERATED FROM PYTHON SOURCE LINES 70-72
 
 .. code-block:: Python
 
     ellipsoid_volume = ellipsoid.to_volume(grid=grid)
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 73-84
+
+.. code-block:: Python
 
     ellipsoid_figure = ellipsoid_volume.plot_3d(
         backend="plotly",
@@ -142,7 +164,7 @@ is tilted about y; no voxel-array rotation or interpolation is performed.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 83-88
+.. GENERATED FROM PYTHON SOURCE LINES 85-90
 
 Compare scattering
 ------------------
@@ -150,7 +172,7 @@ The curves use the x-z observation meridian and cumulative first Born order.
 Differences reflect both geometry and material contrast; this
 comparison does not isolate shape alone or validate against an exact solver.
 
-.. GENERATED FROM PYTHON SOURCE LINES 88-114
+.. GENERATED FROM PYTHON SOURCE LINES 90-99
 
 .. code-block:: Python
 
@@ -162,6 +184,17 @@ comparison does not isolate shape alone or validate against an exact solver.
     )
 
     angles = np.linspace(0, 180, 121) * ureg.degree
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 100-117
+
+.. code-block:: Python
 
     figure, axis = plt.subplots(layout="constrained")
 
@@ -195,7 +228,7 @@ comparison does not isolate shape alone or validate against an exact solver.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.416 seconds)
+   **Total running time of the script:** (0 minutes 0.254 seconds)
 
 
 .. _sphx_glr_download_auto_examples_structured_media_particle_families.py:

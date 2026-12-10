@@ -91,7 +91,7 @@ Refine one angular axis at a time
 Identical consecutive seeds give the same volumes in every calculation.
 Voxel and finite-sample errors remain fixed throughout this comparison.
 
-.. GENERATED FROM PYTHON SOURCE LINES 63-126
+.. GENERATED FROM PYTHON SOURCE LINES 63-109
 
 .. code-block:: Python
 
@@ -141,6 +141,17 @@ Voxel and finite-sample errors remain fixed throughout this comparison.
 
         azimuth_error.append(abs(result.mu_s.to("1 / meter").magnitude[0] / reference_mu - 1))
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 110-127
+
+.. code-block:: Python
+
     figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 
     for axis, counts, errors, label in (
@@ -170,7 +181,7 @@ Voxel and finite-sample errors remain fixed throughout this comparison.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 127-133
+.. GENERATED FROM PYTHON SOURCE LINES 128-134
 
 Inspect one ensemble realization in 3D
 --------------------------------------
@@ -179,7 +190,7 @@ not an ensemble average or an infinite-medium material boundary.
 Plotly shows interactive contours of the sampled medium.
 Color represents refractive index; contour geometry interpolates voxel samples.
 
-.. GENERATED FROM PYTHON SOURCE LINES 133-144
+.. GENERATED FROM PYTHON SOURCE LINES 134-139
 
 .. code-block:: Python
 
@@ -187,6 +198,17 @@ Color represents refractive index; contour geometry interpolates voxel samples.
         grid=grid,
         seed=42,
     )
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 140-146
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         field="refractive_index",
@@ -208,7 +230,7 @@ Color represents refractive index; contour geometry interpolates voxel samples.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 1.049 seconds)
+   **Total running time of the script:** (0 minutes 0.494 seconds)
 
 
 .. _sphx_glr_download_auto_examples_validation_angular_convergence.py:

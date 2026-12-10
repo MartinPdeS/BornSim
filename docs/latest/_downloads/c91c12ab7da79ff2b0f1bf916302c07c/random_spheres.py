@@ -37,6 +37,7 @@ volume = medium.to_volume(
     seed=42,
 )
 
+# %%
 figure = volume.plot_3d(
     backend="plotly",
     mode="volume",

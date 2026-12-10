@@ -91,7 +91,7 @@ normalized by scattered power alone; absorbed power is not another direction.
 Azimuth averaging below is explicit because a finite realization need not be
 rotationally symmetric.
 
-.. GENERATED FROM PYTHON SOURCE LINES 62-100
+.. GENERATED FROM PYTHON SOURCE LINES 62-68
 
 .. code-block:: Python
 
@@ -100,6 +100,17 @@ rotationally symmetric.
     reference_averaged = reference.azimuth_average()
 
     angles = result.angles.to("degree").magnitude
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 69-101
+
+.. code-block:: Python
 
     figure, axes = plt.subplots(1, 2, figsize=(11, 4), layout="constrained")
 
@@ -145,7 +156,7 @@ rotationally symmetric.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 101-108
+.. GENERATED FROM PYTHON SOURCE LINES 102-109
 
 Absorbed power and the incident-field limit
 --------------------------------------------------
@@ -155,7 +166,7 @@ Subsequent orders include the change in local illumination from rescattering.
 This dissipation estimate and the truncated scattering calculation need not
 satisfy the optical theorem exactly at a finite Born order.
 
-.. GENERATED FROM PYTHON SOURCE LINES 108-135
+.. GENERATED FROM PYTHON SOURCE LINES 109-117
 
 .. code-block:: Python
 
@@ -166,6 +177,17 @@ satisfy the optical theorem exactly at a finite Born order.
     np.testing.assert_allclose(result.mu_a.magnitude[0], incident_limit.magnitude)
 
     np.testing.assert_array_equal(reference.mu_a.magnitude, np.zeros(4))
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 118-134
+
+.. code-block:: Python
 
     absorption_figure, absorption_axis = plt.subplots(layout="constrained")
 
@@ -183,9 +205,6 @@ satisfy the optical theorem exactly at a finite Born order.
 
     plt.show()
 
-    for index, coefficient in enumerate(result.mu_a.to("1 / meter").magnitude, start=1):
-        print(f"Through scattering order {index}: mu_a = {coefficient:.6g} m⁻¹")
-
 
 
 
@@ -193,6 +212,20 @@ satisfy the optical theorem exactly at a finite Born order.
    :alt: absorbing random medium
    :srcset: /auto_examples/born_orders/images/sphx_glr_absorbing_random_medium_002.png
    :class: sphx-glr-single-img
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 135-138
+
+.. code-block:: Python
+
+    for index, coefficient in enumerate(result.mu_a.to("1 / meter").magnitude, start=1):
+        print(f"Through scattering order {index}: mu_a = {coefficient:.6g} m⁻¹")
+
+
+
 
 
 .. rst-class:: sphx-glr-script-out
@@ -207,7 +240,7 @@ satisfy the optical theorem exactly at a finite Born order.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 136-141
+.. GENERATED FROM PYTHON SOURCE LINES 139-144
 
 Born-term diagnostics
 ---------------------
@@ -215,7 +248,7 @@ Decreasing terms alone do not certify accuracy. Refine the grid, angular
 quadrature and sample size as well as comparing orders. Small differences
 between the curves are expected for this deliberately weak perturbation.
 
-.. GENERATED FROM PYTHON SOURCE LINES 141-144
+.. GENERATED FROM PYTHON SOURCE LINES 144-147
 
 .. code-block:: Python
 
@@ -237,7 +270,7 @@ between the curves are expected for this deliberately weak perturbation.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.814 seconds)
+   **Total running time of the script:** (0 minutes 0.495 seconds)
 
 
 .. _sphx_glr_download_auto_examples_born_orders_absorbing_random_medium.py:

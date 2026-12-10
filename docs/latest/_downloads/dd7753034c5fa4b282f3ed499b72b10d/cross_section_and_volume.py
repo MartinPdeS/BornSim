@@ -33,6 +33,7 @@ medium.add_structures(sphere)
 
 volume = medium.to_volume(grid=grid)
 
+# %%
 volume_figure = volume.plot_3d(
     field="refractive_index",
 )
@@ -45,6 +46,7 @@ solver = Solver(
     order=4,
 )
 
+# %%
 figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 
 for count in (10, 12, 16):

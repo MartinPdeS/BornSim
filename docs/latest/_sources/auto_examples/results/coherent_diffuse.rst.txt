@@ -25,7 +25,7 @@ Absorption belongs to the random-medium configuration, so every realization
 has a reproducible kappa field. Compare total intensity, the intensity of the
 mean scattered amplitude, and their difference through third Born order.
 
-.. GENERATED FROM PYTHON SOURCE LINES 9-69
+.. GENERATED FROM PYTHON SOURCE LINES 9-41
 
 .. code-block:: Python
 
@@ -61,6 +61,17 @@ mean scattered amplitude, and their difference through third Born order.
 
     averaged = result.azimuth_average()
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 42-57
+
+.. code-block:: Python
+
     figure, axis = plt.subplots(layout="constrained")
 
     for label, data in (
@@ -75,6 +86,22 @@ mean scattered amplitude, and their difference through third Born order.
     axis.legend()
 
     plt.show()
+
+
+
+
+.. image-sg:: /auto_examples/results/images/sphx_glr_coherent_diffuse_001.png
+   :alt: coherent diffuse
+   :srcset: /auto_examples/results/images/sphx_glr_coherent_diffuse_001.png
+   :class: sphx-glr-single-img
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 58-71
+
+.. code-block:: Python
 
     absorption_figure, absorption_axis = plt.subplots(layout="constrained")
 
@@ -92,28 +119,16 @@ mean scattered amplitude, and their difference through third Born order.
 
 
 
-.. rst-class:: sphx-glr-horizontal
-
-
-    *
-
-      .. image-sg:: /auto_examples/results/images/sphx_glr_coherent_diffuse_001.png
-         :alt: coherent diffuse
-         :srcset: /auto_examples/results/images/sphx_glr_coherent_diffuse_001.png
-         :class: sphx-glr-multi-img
-
-    *
-
-      .. image-sg:: /auto_examples/results/images/sphx_glr_coherent_diffuse_002.png
-         :alt: coherent diffuse
-         :srcset: /auto_examples/results/images/sphx_glr_coherent_diffuse_002.png
-         :class: sphx-glr-multi-img
+.. image-sg:: /auto_examples/results/images/sphx_glr_coherent_diffuse_002.png
+   :alt: coherent diffuse
+   :srcset: /auto_examples/results/images/sphx_glr_coherent_diffuse_002.png
+   :class: sphx-glr-single-img
 
 
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 70-78
+.. GENERATED FROM PYTHON SOURCE LINES 72-80
 
 Statistical interpretation
 ----------------------------
@@ -124,14 +139,14 @@ one realization it is zero, not evidence of no diffuse scattering. Increase
 ensemble size to assess these effects. Error bars here describe sampling
 uncertainty in absorption, not mesh errors or model validity.
 
-.. GENERATED FROM PYTHON SOURCE LINES 80-84
+.. GENERATED FROM PYTHON SOURCE LINES 82-86
 
 Ensemble-size stability
 -------------------------
 Shared initial seeds correlate the estimates. These are stability comparisons,
 not independent estimates of an error bar on the difference.
 
-.. GENERATED FROM PYTHON SOURCE LINES 84-94
+.. GENERATED FROM PYTHON SOURCE LINES 86-96
 
 .. code-block:: Python
 
@@ -154,11 +169,11 @@ not independent estimates of an error bar on the difference.
  .. code-block:: none
 
     Observable stability (not a physical-validity certificate):
-    4 seeds: mu_s=17.3245 m^-1, mu_a=9919.034467737558, residual=9.354673840879905e-11, stable=False
-    8 seeds: mu_s=17.7404 m^-1, mu_a=9918.220264466316, residual=9.375477992306911e-11, stable=False
-      Changes: {'mu_s': 0.02343873593135006, 'mu_a': 8.208493214641103e-05, 'g': 0.11485254677613699, 'phase_l1': 0.16452609011267225}
-    16 seeds: mu_s=15.9665 m^-1, mu_a=9918.270279016817, residual=9.375477992306911e-11, stable=False
-      Changes: {'mu_s': 0.0999915664222087, 'mu_a': 5.042668640212119e-06, 'g': 0.0013280618258851296, 'phase_l1': 0.010823332785659437}
+    4 seeds: mu_s=17.3245 m^-1, mu_a=9919.034467737558, residual=9.354673840879911e-11, stable=False
+    8 seeds: mu_s=17.7404 m^-1, mu_a=9918.220264466316, residual=9.375477992306912e-11, stable=False
+      Changes: {'mu_s': 0.023438735931350253, 'mu_a': 8.208493214641103e-05, 'g': 0.1148525467761371, 'phase_l1': 0.16452609011267233}
+    16 seeds: mu_s=15.9665 m^-1, mu_a=9918.270279016817, residual=9.375477992306912e-11, stable=False
+      Changes: {'mu_s': 0.09999156642220879, 'mu_a': 5.042668640212119e-06, 'g': 0.0013280618258851296, 'phase_l1': 0.010823332785659416}
 
 
 
@@ -166,7 +181,7 @@ not independent estimates of an error bar on the difference.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 3.566 seconds)
+   **Total running time of the script:** (0 minutes 2.079 seconds)
 
 
 .. _sphx_glr_download_auto_examples_results_coherent_diffuse.py:

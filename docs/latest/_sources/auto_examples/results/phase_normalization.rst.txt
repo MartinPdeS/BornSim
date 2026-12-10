@@ -26,7 +26,7 @@ A phase function is a density per steradian. After explicit azimuth averaging,
 Full solid-angle sampling supplies normalization separately at each Born order.
 An angular cut alone cannot provide this normalization.
 
-.. GENERATED FROM PYTHON SOURCE LINES 10-40
+.. GENERATED FROM PYTHON SOURCE LINES 10-36
 
 .. code-block:: Python
 
@@ -56,6 +56,17 @@ An angular cut alone cannot provide this normalization.
 
     volume = medium.to_volume(grid=grid)
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 38-42
+
+.. code-block:: Python
+
     volume_figure = volume.plot_3d(
         field="refractive_index",
     )
@@ -71,7 +82,7 @@ An angular cut alone cannot provide this normalization.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 42-76
+.. GENERATED FROM PYTHON SOURCE LINES 43-58
 
 .. code-block:: Python
 
@@ -89,6 +100,17 @@ An angular cut alone cannot provide this normalization.
     theta = averaged.angles.to("radian").magnitude
 
     phase_density = averaged.phase_function.to("1 / steradian").magnitude
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 59-78
+
+.. code-block:: Python
 
     figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 
@@ -124,7 +146,7 @@ An angular cut alone cannot provide this normalization.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.670 seconds)
+   **Total running time of the script:** (0 minutes 0.391 seconds)
 
 
 .. _sphx_glr_download_auto_examples_results_phase_normalization.py:

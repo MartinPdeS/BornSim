@@ -62,6 +62,7 @@ isolated = result.term_differential.to("1 / meter / steradian").magnitude
 
 incoherent = np.cumsum(isolated, axis=0)
 
+# %%
 figure, (intensity_axis, interference_axis) = plt.subplots(1, 2, figsize=(11, 4), layout="constrained")
 
 for order, color in ((2, "#0072B2"), (3, "#D55E00")):

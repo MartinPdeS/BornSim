@@ -198,7 +198,7 @@ A fixed random volume need not be axisymmetric. Its field norms can be
 inspected without inferring a normalized phase function from one cut.
 Decreasing terms do not certify Born convergence.
 
-.. GENERATED FROM PYTHON SOURCE LINES 99-110
+.. GENERATED FROM PYTHON SOURCE LINES 99-106
 
 .. code-block:: Python
 
@@ -208,6 +208,17 @@ Decreasing terms do not certify Born convergence.
     )
 
     numerical = solver.solve(target=volume)
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 107-111
+
+.. code-block:: Python
 
     numerical.plot_field_norms()
 
@@ -225,7 +236,7 @@ Decreasing terms do not certify Born convergence.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 111-116
+.. GENERATED FROM PYTHON SOURCE LINES 112-117
 
 Inspect the medium in 3D
 ------------------------
@@ -233,7 +244,7 @@ Inspect the actual finite input sample with physical spatial axes.
 Plotly shows interactive contours of the sampled medium.
 Color represents refractive index; contour geometry interpolates voxel samples.
 
-.. GENERATED FROM PYTHON SOURCE LINES 116-122
+.. GENERATED FROM PYTHON SOURCE LINES 117-123
 
 .. code-block:: Python
 
@@ -257,7 +268,7 @@ Color represents refractive index; contour geometry interpolates voxel samples.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.973 seconds)
+   **Total running time of the script:** (0 minutes 0.585 seconds)
 
 
 .. _sphx_glr_download_auto_examples_results_result_plots.py:

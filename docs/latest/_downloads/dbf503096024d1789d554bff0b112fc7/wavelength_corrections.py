@@ -34,6 +34,7 @@ medium.add_structures(sphere)
 
 volume = medium.to_volume(grid=grid)
 
+# %%
 volume_figure = volume.plot_3d(
     field="refractive_index",
 )
@@ -41,6 +42,7 @@ volume_figure = volume.plot_3d(
 # %%
 angles = np.linspace(0, 180, 91) * ureg.degree
 
+# %%
 figure, axes = plt.subplots(1, 3, figsize=(12, 3.5), layout="constrained")
 
 for wavelength, axis in zip((450, 633, 850), axes, strict=True):

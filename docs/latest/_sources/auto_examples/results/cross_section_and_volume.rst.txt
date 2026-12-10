@@ -26,7 +26,7 @@ The box-normalized scattering coefficient changes with sample volume, while
 its product with that volume is the scattering cross section. Padding tests
 representation and normalization, not an infinite-medium transport limit.
 
-.. GENERATED FROM PYTHON SOURCE LINES 10-39
+.. GENERATED FROM PYTHON SOURCE LINES 10-35
 
 .. code-block:: Python
 
@@ -55,6 +55,17 @@ representation and normalization, not an infinite-medium transport limit.
 
     volume = medium.to_volume(grid=grid)
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 37-41
+
+.. code-block:: Python
+
     volume_figure = volume.plot_3d(
         field="refractive_index",
     )
@@ -70,7 +81,7 @@ representation and normalization, not an infinite-medium transport limit.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 41-78
+.. GENERATED FROM PYTHON SOURCE LINES 42-49
 
 .. code-block:: Python
 
@@ -80,6 +91,17 @@ representation and normalization, not an infinite-medium transport limit.
         source=source,
         order=4,
     )
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 50-80
+
+.. code-block:: Python
 
     figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 
@@ -134,7 +156,7 @@ representation and normalization, not an infinite-medium transport limit.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 2.122 seconds)
+   **Total running time of the script:** (0 minutes 1.259 seconds)
 
 
 .. _sphx_glr_download_auto_examples_results_cross_section_and_volume.py:

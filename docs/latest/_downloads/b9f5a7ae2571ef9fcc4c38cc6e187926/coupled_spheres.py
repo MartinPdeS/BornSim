@@ -44,6 +44,7 @@ angles = np.linspace(0, 180, 91) * ureg.degree
 
 results = []
 
+# %%
 for structures in ((left_sphere,), (right_sphere,), (left_sphere, right_sphere)):
     medium = StructuredMedium()
 
@@ -72,6 +73,7 @@ independent_intensity = np.mean(np.sum(abs(independent_amplitudes.to("nanometer"
 
 joint_intensity = results[2].differential_cross_section.to("nanometer**2 / steradian").magnitude
 
+# %%
 figure, axis = plt.subplots(layout="constrained")
 
 for order in (1, 3):

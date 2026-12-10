@@ -134,6 +134,7 @@ plt.show()
 # Show one finite input sample with its physical spatial axes.
 preview_volume = preview_volumes["gaussian"]
 
+# %%
 medium_figure = preview_volume.plot_3d(
     backend="plotly",
     mode="volume",
@@ -151,6 +152,7 @@ if "--no-browser" not in sys.argv:
 # Show one finite input sample with its physical spatial axes.
 preview_volume = preview_volumes["exponential"]
 
+# %%
 medium_figure = preview_volume.plot_3d(
     backend="plotly",
     mode="volume",

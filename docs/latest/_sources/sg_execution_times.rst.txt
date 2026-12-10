@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:47.722** total execution time for 31 files **from all galleries**:
+**00:27.498** total execution time for 31 files **from all galleries**:
 
 .. container::
 
@@ -33,95 +33,95 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_validation_convergence_reports.py` (``../examples/validation/convergence_reports.py``)
-     - 00:08.936
+     - 00:05.233
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_dielectric_sphere.py` (``../examples/structured_media/dielectric_sphere.py``)
-     - 00:05.781
+     - 00:03.060
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_theory_directional_interference.py` (``../examples/structured_media/theory_directional_interference.py``)
-     - 00:05.101
+     - 00:02.742
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_coherent_diffuse.py` (``../examples/results/coherent_diffuse.py``)
-     - 00:03.566
+     - 00:02.079
      - 0.0
    * - :ref:`sphx_glr_auto_examples_born_orders_contrast_sensitivity.py` (``../examples/born_orders/contrast_sensitivity.py``)
-     - 00:02.579
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_random_media_wavelength_dependence.py` (``../examples/random_media/wavelength_dependence.py``)
-     - 00:02.134
+     - 00:01.417
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_cross_section_and_volume.py` (``../examples/results/cross_section_and_volume.py``)
-     - 00:02.122
+     - 00:01.259
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_random_media_wavelength_dependence.py` (``../examples/random_media/wavelength_dependence.py``)
+     - 00:01.188
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_illumination_polarization.py` (``../examples/structured_media/illumination_polarization.py``)
-     - 00:01.802
+     - 00:01.127
      - 0.0
    * - :ref:`sphx_glr_auto_examples_validation_absorbing_sphere_balance.py` (``../examples/validation/absorbing_sphere_balance.py``)
-     - 00:01.469
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_random_media_theory_random_fields.py` (``../examples/random_media/theory_random_fields.py``)
-     - 00:01.058
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_validation_angular_convergence.py` (``../examples/validation/angular_convergence.py``)
-     - 00:01.049
+     - 00:00.928
      - 0.0
    * - :ref:`sphx_glr_auto_examples_random_media_covariance_models.py` (``../examples/random_media/covariance_models.py``)
-     - 00:01.034
+     - 00:00.686
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_random_media_theory_random_fields.py` (``../examples/random_media/theory_random_fields.py``)
+     - 00:00.655
      - 0.0
    * - :ref:`sphx_glr_auto_examples_random_media_phase_function.py` (``../examples/random_media/phase_function.py``)
-     - 00:01.021
+     - 00:00.602
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_result_plots.py` (``../examples/results/result_plots.py``)
-     - 00:00.973
+     - 00:00.585
      - 0.0
    * - :ref:`sphx_glr_auto_examples_validation_finite_size_comparison.py` (``../examples/validation/finite_size_comparison.py``)
-     - 00:00.962
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_born_orders_compare_orders.py` (``../examples/born_orders/compare_orders.py``)
-     - 00:00.820
+     - 00:00.537
      - 0.0
    * - :ref:`sphx_glr_auto_examples_born_orders_absorbing_random_medium.py` (``../examples/born_orders/absorbing_random_medium.py``)
-     - 00:00.814
+     - 00:00.495
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_validation_angular_convergence.py` (``../examples/validation/angular_convergence.py``)
+     - 00:00.494
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_born_orders_compare_orders.py` (``../examples/born_orders/compare_orders.py``)
+     - 00:00.482
      - 0.0
    * - :ref:`sphx_glr_auto_examples_validation_ensemble_sampling.py` (``../examples/validation/ensemble_sampling.py``)
-     - 00:00.812
+     - 00:00.477
      - 0.0
    * - :ref:`sphx_glr_auto_examples_born_orders_wavelength_corrections.py` (``../examples/born_orders/wavelength_corrections.py``)
-     - 00:00.677
+     - 00:00.392
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_phase_normalization.py` (``../examples/results/phase_normalization.py``)
-     - 00:00.670
+     - 00:00.391
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_angular_cut_and_full.py` (``../examples/results/angular_cut_and_full.py``)
-     - 00:00.638
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_born_orders_coupled_spheres.py` (``../examples/born_orders/coupled_spheres.py``)
-     - 00:00.528
+     - 00:00.384
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_periodic_array.py` (``../examples/structured_media/periodic_array.py``)
-     - 00:00.517
+     - 00:00.349
      - 0.0
-   * - :ref:`sphx_glr_auto_examples_results_save_load_results.py` (``../examples/results/save_load_results.py``)
-     - 00:00.423
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_structured_media_particle_families.py` (``../examples/structured_media/particle_families.py``)
-     - 00:00.416
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_structured_media_structured_media.py` (``../examples/structured_media/structured_media.py``)
-     - 00:00.399
+   * - :ref:`sphx_glr_auto_examples_born_orders_coupled_spheres.py` (``../examples/born_orders/coupled_spheres.py``)
+     - 00:00.315
      - 0.0
    * - :ref:`sphx_glr_auto_examples_random_media_random_medium.py` (``../examples/random_media/random_medium.py``)
-     - 00:00.386
+     - 00:00.282
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_structured_media_particle_families.py` (``../examples/structured_media/particle_families.py``)
+     - 00:00.254
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_results_save_load_results.py` (``../examples/results/save_load_results.py``)
+     - 00:00.245
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_structured_media_structured_media.py` (``../examples/structured_media/structured_media.py``)
+     - 00:00.230
      - 0.0
    * - :ref:`sphx_glr_auto_examples_validation_grid_refinement.py` (``../examples/validation/grid_refinement.py``)
-     - 00:00.356
+     - 00:00.216
      - 0.0
    * - :ref:`sphx_glr_auto_examples_born_orders_born_interference.py` (``../examples/born_orders/born_interference.py``)
-     - 00:00.323
+     - 00:00.186
      - 0.0
    * - :ref:`sphx_glr_auto_examples_structured_media_antenna_rods.py` (``../examples/structured_media/antenna_rods.py``)
-     - 00:00.300
+     - 00:00.172
      - 0.0
    * - :ref:`sphx_glr_auto_examples_random_media_random_spheres.py` (``../examples/random_media/random_spheres.py``)
-     - 00:00.058
+     - 00:00.035
      - 0.0

@@ -196,11 +196,22 @@ Gaussian medium in 3D
 ---------------------
 Show one finite input sample with its physical spatial axes.
 
-.. GENERATED FROM PYTHON SOURCE LINES 155-168
+.. GENERATED FROM PYTHON SOURCE LINES 155-157
 
 .. code-block:: Python
 
     preview_volume = preview_volumes["gaussian"]
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 158-169
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         backend="plotly",
@@ -224,17 +235,28 @@ Show one finite input sample with its physical spatial axes.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 169-172
+.. GENERATED FROM PYTHON SOURCE LINES 170-173
 
 Exponential medium in 3D
 ------------------------
 Show one finite input sample with its physical spatial axes.
 
-.. GENERATED FROM PYTHON SOURCE LINES 172-185
+.. GENERATED FROM PYTHON SOURCE LINES 173-175
 
 .. code-block:: Python
 
     preview_volume = preview_volumes["exponential"]
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 176-187
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         backend="plotly",
@@ -258,17 +280,28 @@ Show one finite input sample with its physical spatial axes.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 186-189
+.. GENERATED FROM PYTHON SOURCE LINES 188-191
 
 Whittle–Matérn medium in 3D
 ---------------------------
 Show one finite input sample with its physical spatial axes.
 
-.. GENERATED FROM PYTHON SOURCE LINES 189-202
+.. GENERATED FROM PYTHON SOURCE LINES 191-193
 
 .. code-block:: Python
 
     preview_volume = preview_volumes["matern"]
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 194-205
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         backend="plotly",
@@ -292,7 +325,7 @@ Show one finite input sample with its physical spatial axes.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 203-208
+.. GENERATED FROM PYTHON SOURCE LINES 206-211
 
 Compare sampled and predicted covariances
 -----------------------------------------
@@ -300,7 +333,7 @@ Reuse the ensemble estimates above. Error bars describe realization
 sampling; dashed curves use the discrete synthesis and dotted curves the
 continuum covariance, which need not match on a finite grid.
 
-.. GENERATED FROM PYTHON SOURCE LINES 208-252
+.. GENERATED FROM PYTHON SOURCE LINES 211-255
 
 .. code-block:: Python
 
@@ -363,7 +396,7 @@ continuum covariance, which need not match on a finite grid.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 1.058 seconds)
+   **Total running time of the script:** (0 minutes 0.655 seconds)
 
 
 .. _sphx_glr_download_auto_examples_random_media_theory_random_fields.py:

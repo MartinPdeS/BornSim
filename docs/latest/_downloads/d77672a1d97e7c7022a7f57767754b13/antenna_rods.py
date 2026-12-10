@@ -76,6 +76,7 @@ result = solver.solve_cut(
 
 cross_section = result.differential_cross_section.to("nanometer**2 / steradian")
 
+# %%
 scattering_figure, scattering_axis = plt.subplots(figsize=(7, 4), layout="constrained")
 
 scattering_axis.plot(angles.to("degree").magnitude, cross_section.magnitude[-1])

@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:08.391** total execution time for 6 files **from auto_examples/results**:
+**00:04.943** total execution time for 6 files **from auto_examples/results**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_results_coherent_diffuse.py` (``coherent_diffuse.py``)
-     - 00:03.566
+     - 00:02.079
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_cross_section_and_volume.py` (``cross_section_and_volume.py``)
-     - 00:02.122
+     - 00:01.259
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_result_plots.py` (``result_plots.py``)
-     - 00:00.973
+     - 00:00.585
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_phase_normalization.py` (``phase_normalization.py``)
-     - 00:00.670
+     - 00:00.391
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_angular_cut_and_full.py` (``angular_cut_and_full.py``)
-     - 00:00.638
+     - 00:00.384
      - 0.0
    * - :ref:`sphx_glr_auto_examples_results_save_load_results.py` (``save_load_results.py``)
-     - 00:00.423
+     - 00:00.245
      - 0.0

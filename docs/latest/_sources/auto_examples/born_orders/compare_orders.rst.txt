@@ -27,7 +27,7 @@ Integrated coefficients describe finite samples rather than an infinite
 medium. Error bars describe realization sampling, not discretization error.
 Field-term diagnostics alone do not certify convergence.
 
-.. GENERATED FROM PYTHON SOURCE LINES 11-58
+.. GENERATED FROM PYTHON SOURCE LINES 11-54
 
 .. code-block:: Python
 
@@ -74,17 +74,8 @@ Field-term diagnostics alone do not certify convergence.
     for index, coefficient in enumerate(result.mu_s.to("1 / meter").magnitude, start=1):
         print(f"Through order {index}: effective μs = {coefficient:.5g} m⁻¹")
 
-    result.plot()
-
-    plt.show()
 
 
-
-
-.. image-sg:: /auto_examples/born_orders/images/sphx_glr_compare_orders_001.png
-   :alt: Finite-sample scattering · meridian phi = 0 degrees
-   :srcset: /auto_examples/born_orders/images/sphx_glr_compare_orders_001.png
-   :class: sphx-glr-single-img
 
 
 .. rst-class:: sphx-glr-script-out
@@ -98,14 +89,34 @@ Field-term diagnostics alone do not certify convergence.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 60-64
+.. GENERATED FROM PYTHON SOURCE LINES 56-60
+
+.. code-block:: Python
+
+    result.plot()
+
+    plt.show()
+
+
+
+
+.. image-sg:: /auto_examples/born_orders/images/sphx_glr_compare_orders_001.png
+   :alt: Finite-sample scattering · meridian phi = 0 degrees
+   :srcset: /auto_examples/born_orders/images/sphx_glr_compare_orders_001.png
+   :class: sphx-glr-single-img
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 61-65
 
 Field-term diagnostics
 ----------------------
 Compare field terms separately from the scattering curves. Decreasing
 terms alone do not certify convergence of the Born series.
 
-.. GENERATED FROM PYTHON SOURCE LINES 64-68
+.. GENERATED FROM PYTHON SOURCE LINES 65-69
 
 .. code-block:: Python
 
@@ -125,7 +136,7 @@ terms alone do not certify convergence of the Born series.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 69-75
+.. GENERATED FROM PYTHON SOURCE LINES 70-76
 
 Inspect one ensemble realization in 3D
 --------------------------------------
@@ -134,7 +145,7 @@ not an ensemble average or an infinite-medium material boundary.
 Plotly shows interactive contours of the sampled medium.
 Color represents refractive index; contour geometry interpolates voxel samples.
 
-.. GENERATED FROM PYTHON SOURCE LINES 75-86
+.. GENERATED FROM PYTHON SOURCE LINES 76-81
 
 .. code-block:: Python
 
@@ -142,6 +153,17 @@ Color represents refractive index; contour geometry interpolates voxel samples.
         grid=grid,
         seed=42,
     )
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 82-88
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         field="refractive_index",
@@ -163,7 +185,7 @@ Color represents refractive index; contour geometry interpolates voxel samples.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.820 seconds)
+   **Total running time of the script:** (0 minutes 0.482 seconds)
 
 
 .. _sphx_glr_download_auto_examples_born_orders_compare_orders.py:

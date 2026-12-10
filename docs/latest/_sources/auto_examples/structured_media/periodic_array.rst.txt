@@ -153,7 +153,7 @@ direction: their first-order amplitudes add, giving nine times the single
 intensity rather than three times. The spacing is an integer voxel count,
 so translated particles have identical discrete masks here.
 
-.. GENERATED FROM PYTHON SOURCE LINES 91-136
+.. GENERATED FROM PYTHON SOURCE LINES 91-120
 
 .. code-block:: Python
 
@@ -186,6 +186,17 @@ so translated particles have identical discrete masks here.
         rtol=1e-12,
     )
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 121-137
+
+.. code-block:: Python
+
     figure, axis = plt.subplots(figsize=(7, 4), layout="constrained")
 
     axis.plot(angles.to("degree").magnitude, array_cross_section.magnitude[-1], label="Coherent three-sphere array")
@@ -217,7 +228,7 @@ so translated particles have identical discrete masks here.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.517 seconds)
+   **Total running time of the script:** (0 minutes 0.349 seconds)
 
 
 .. _sphx_glr_download_auto_examples_structured_media_periodic_array.py:

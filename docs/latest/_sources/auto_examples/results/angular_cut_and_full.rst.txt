@@ -26,7 +26,7 @@ second order. The cut keeps complex amplitudes but has no integrated scattering
 coefficient. Full quadrature additionally supplies finite-sample coefficients.
 Changing observation sampling does not change the internal Born field.
 
-.. GENERATED FROM PYTHON SOURCE LINES 10-40
+.. GENERATED FROM PYTHON SOURCE LINES 10-36
 
 .. code-block:: Python
 
@@ -56,6 +56,17 @@ Changing observation sampling does not change the internal Born field.
 
     volume = medium.to_volume(grid=grid)
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 38-42
+
+.. code-block:: Python
+
     volume_figure = volume.plot_3d(
         field="refractive_index",
     )
@@ -71,7 +82,7 @@ Changing observation sampling does not change the internal Born field.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 42-78
+.. GENERATED FROM PYTHON SOURCE LINES 43-76
 
 .. code-block:: Python
 
@@ -108,16 +119,8 @@ Changing observation sampling does not change the internal Born field.
 
     print(f"Full-solve finite-sample scattering coefficient: {full_result.mu_s}")
 
-    cut_result.plot_cross_section()
-
-    plt.show()
 
 
-
-.. image-sg:: /auto_examples/results/images/sphx_glr_angular_cut_and_full_001.png
-   :alt: Finite-sample differential cross section
-   :srcset: /auto_examples/results/images/sphx_glr_angular_cut_and_full_001.png
-   :class: sphx-glr-single-img
 
 
 .. rst-class:: sphx-glr-script-out
@@ -130,10 +133,29 @@ Changing observation sampling does not change the internal Born field.
 
 
 
+.. GENERATED FROM PYTHON SOURCE LINES 77-80
+
+.. code-block:: Python
+
+    cut_result.plot_cross_section()
+
+    plt.show()
+
+
+
+.. image-sg:: /auto_examples/results/images/sphx_glr_angular_cut_and_full_001.png
+   :alt: Finite-sample differential cross section
+   :srcset: /auto_examples/results/images/sphx_glr_angular_cut_and_full_001.png
+   :class: sphx-glr-single-img
+
+
+
+
+
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.638 seconds)
+   **Total running time of the script:** (0 minutes 0.384 seconds)
 
 
 .. _sphx_glr_download_auto_examples_results_angular_cut_and_full.py:

@@ -78,6 +78,7 @@ for covariance_model in ("gaussian", "exponential"):
 # absolute refractive index; opacity does not represent material absorption.
 gaussian_volume = volumes_by_covariance["gaussian"]
 
+# %%
 gaussian_figure = gaussian_volume.plot_3d(
     field="refractive_index",
 )
@@ -92,6 +93,7 @@ if "--no-browser" not in sys.argv:
 # rendering settings. Correlation length conventions differ between models.
 exponential_volume = volumes_by_covariance["exponential"]
 
+# %%
 exponential_figure = exponential_volume.plot_3d(
     field="refractive_index",
 )

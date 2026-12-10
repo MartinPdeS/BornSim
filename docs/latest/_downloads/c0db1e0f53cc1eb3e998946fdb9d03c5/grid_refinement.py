@@ -71,6 +71,7 @@ for count in cells:
 
     relative_errors.append(abs(amplitude - reference) / abs(reference))
 
+# %%
 figure, axis = plt.subplots(layout="constrained")
 
 axis.loglog(cells, relative_errors, "o-", label="First-order amplitude error")

@@ -49,7 +49,7 @@ These small examples illustrate corrections, not a universal convergence bound.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 24-59
+.. GENERATED FROM PYTHON SOURCE LINES 24-33
 
 .. code-block:: Python
 
@@ -61,6 +61,17 @@ These small examples illustrate corrections, not a universal convergence bound.
     )
 
     scattering_areas = []
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 34-60
+
+.. code-block:: Python
 
     for delta_refractive_index in (-0.04, -0.02, 0.02, 0.04):
         sphere = Sphere(
@@ -99,11 +110,11 @@ These small examples illustrate corrections, not a universal convergence bound.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 60-61
+.. GENERATED FROM PYTHON SOURCE LINES 61-62
 
 Compare cumulative cross sections on the same scale.
 
-.. GENERATED FROM PYTHON SOURCE LINES 61-71
+.. GENERATED FROM PYTHON SOURCE LINES 62-72
 
 .. code-block:: Python
 
@@ -132,7 +143,7 @@ Compare cumulative cross sections on the same scale.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 2.579 seconds)
+   **Total running time of the script:** (0 minutes 1.417 seconds)
 
 
 .. _sphx_glr_download_auto_examples_born_orders_contrast_sensitivity.py:

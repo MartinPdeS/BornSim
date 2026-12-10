@@ -26,7 +26,7 @@ grid. Its first-order amplitude has an independent closed-form reference,
 so this example isolates voxel midpoint-quadrature error. It does not test
 higher-order Green-tensor discretization or random-field synthesis.
 
-.. GENERATED FROM PYTHON SOURCE LINES 10-87
+.. GENERATED FROM PYTHON SOURCE LINES 10-73
 
 .. code-block:: Python
 
@@ -93,6 +93,17 @@ higher-order Green-tensor discretization or random-field synthesis.
 
         relative_errors.append(abs(amplitude - reference) / abs(reference))
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 75-89
+
+.. code-block:: Python
+
     figure, axis = plt.subplots(layout="constrained")
 
     axis.loglog(cells, relative_errors, "o-", label="First-order amplitude error")
@@ -119,7 +130,7 @@ higher-order Green-tensor discretization or random-field synthesis.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 89-95
+.. GENERATED FROM PYTHON SOURCE LINES 90-96
 
 Inspect the medium in 3D
 ------------------------
@@ -128,7 +139,7 @@ Plotly shows interactive contours of the sampled medium.
 Color represents refractive index; contour geometry interpolates voxel samples.
 This is the finest grid. The refractive index is constant throughout the sample.
 
-.. GENERATED FROM PYTHON SOURCE LINES 95-101
+.. GENERATED FROM PYTHON SOURCE LINES 96-102
 
 .. code-block:: Python
 
@@ -152,7 +163,7 @@ This is the finest grid. The refractive index is constant throughout the sample.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.356 seconds)
+   **Total running time of the script:** (0 minutes 0.216 seconds)
 
 
 .. _sphx_glr_download_auto_examples_validation_grid_refinement.py:

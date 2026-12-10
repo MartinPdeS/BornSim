@@ -26,7 +26,7 @@ Born order. Curves show the estimated mean with one-standard-error bars.
 One realization has unknown error, represented by NaN. Standard errors
 measure sampling uncertainty, not voxel, quadrature, or finite-size error.
 
-.. GENERATED FROM PYTHON SOURCE LINES 10-93
+.. GENERATED FROM PYTHON SOURCE LINES 10-54
 
 .. code-block:: Python
 
@@ -73,6 +73,17 @@ measure sampling uncertainty, not voxel, quadrature, or finite-size error.
     means = []
 
     errors = []
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 56-95
+
+.. code-block:: Python
 
     figure, axis = plt.subplots(layout="constrained")
 
@@ -125,7 +136,7 @@ measure sampling uncertainty, not voxel, quadrature, or finite-size error.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 95-100
+.. GENERATED FROM PYTHON SOURCE LINES 96-101
 
 Sampling error at a fixed direction
 -----------------------------------
@@ -133,7 +144,7 @@ These are nested ensembles, using the first N consecutive seeds. Their
 estimates are correlated across N. A realized error need not decrease
 monotonically; the N**(-1/2) guide describes independent-sample scaling.
 
-.. GENERATED FROM PYTHON SOURCE LINES 100-116
+.. GENERATED FROM PYTHON SOURCE LINES 101-117
 
 .. code-block:: Python
 
@@ -165,7 +176,7 @@ monotonically; the N**(-1/2) guide describes independent-sample scaling.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 117-123
+.. GENERATED FROM PYTHON SOURCE LINES 118-124
 
 Inspect one ensemble realization in 3D
 --------------------------------------
@@ -174,7 +185,7 @@ not an ensemble average or an infinite-medium material boundary.
 Plotly shows interactive contours of the sampled medium.
 Color represents refractive index; contour geometry interpolates voxel samples.
 
-.. GENERATED FROM PYTHON SOURCE LINES 123-134
+.. GENERATED FROM PYTHON SOURCE LINES 124-129
 
 .. code-block:: Python
 
@@ -182,6 +193,17 @@ Color represents refractive index; contour geometry interpolates voxel samples.
         grid=grid,
         seed=42,
     )
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 130-136
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         field="refractive_index",
@@ -203,7 +225,7 @@ Color represents refractive index; contour geometry interpolates voxel samples.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.812 seconds)
+   **Total running time of the script:** (0 minutes 0.477 seconds)
 
 
 .. _sphx_glr_download_auto_examples_validation_ensemble_sampling.py:

@@ -25,7 +25,7 @@ Assign absorption to a reusable Material before voxelization. Compare forward
 extinction from the optical theorem against scattering plus dissipation.
 Finite-order Born approximations need not satisfy this balance exactly.
 
-.. GENERATED FROM PYTHON SOURCE LINES 9-75
+.. GENERATED FROM PYTHON SOURCE LINES 9-57
 
 .. code-block:: Python
 
@@ -77,6 +77,17 @@ Finite-order Born approximations need not satisfy this balance exactly.
 
     orders = np.arange(1, 5)
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 58-76
+
+.. code-block:: Python
+
     figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 
     axes[0].plot(orders, extinction * 1e18, "o-", label="Forward optical theorem")
@@ -107,7 +118,7 @@ Finite-order Born approximations need not satisfy this balance exactly.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 76-84
+.. GENERATED FROM PYTHON SOURCE LINES 77-85
 
 Validation scope
 -----------------
@@ -121,7 +132,7 @@ constitutive errors can remain even if the balance defect is small.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 1.469 seconds)
+   **Total running time of the script:** (0 minutes 0.928 seconds)
 
 
 .. _sphx_glr_download_auto_examples_validation_absorbing_sphere_balance.py:

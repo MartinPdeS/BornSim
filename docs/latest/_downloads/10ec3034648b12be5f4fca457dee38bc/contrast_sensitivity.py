@@ -30,6 +30,7 @@ solver = Solver(
 
 scattering_areas = []
 
+# %%
 for delta_refractive_index in (-0.04, -0.02, 0.02, 0.04):
     sphere = Sphere(
         radius=70 * ureg.nanometer,

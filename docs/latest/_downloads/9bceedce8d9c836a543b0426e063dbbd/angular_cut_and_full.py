@@ -34,6 +34,7 @@ medium.add_structures(sphere)
 
 volume = medium.to_volume(grid=grid)
 
+# %%
 volume_figure = volume.plot_3d(
     field="refractive_index",
 )
@@ -72,6 +73,7 @@ print(f"Maximum relative meridian difference: {relative_difference:.3e}")
 
 print(f"Full-solve finite-sample scattering coefficient: {full_result.mu_s}")
 
+# %%
 cut_result.plot_cross_section()
 
 plt.show()

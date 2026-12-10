@@ -199,11 +199,22 @@ Centred sphere in 3D
 --------------------
 Show one finite input sample with its physical spatial axes.
 
-.. GENERATED FROM PYTHON SOURCE LINES 147-160
+.. GENERATED FROM PYTHON SOURCE LINES 147-149
 
 .. code-block:: Python
 
     preview_volume = volumes_by_arrangement["Centred sphere"]
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 150-161
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         backend="plotly",
@@ -227,17 +238,28 @@ Show one finite input sample with its physical spatial axes.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 161-164
+.. GENERATED FROM PYTHON SOURCE LINES 162-165
 
 Translated sphere in 3D
 -----------------------
 Show one finite input sample with its physical spatial axes.
 
-.. GENERATED FROM PYTHON SOURCE LINES 164-177
+.. GENERATED FROM PYTHON SOURCE LINES 165-167
 
 .. code-block:: Python
 
     preview_volume = volumes_by_arrangement["Translated sphere"]
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 168-179
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         backend="plotly",
@@ -261,17 +283,28 @@ Show one finite input sample with its physical spatial axes.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 178-181
+.. GENERATED FROM PYTHON SOURCE LINES 180-183
 
 Nonoverlapping sphere pair in 3D
 --------------------------------
 Show one finite input sample with its physical spatial axes.
 
-.. GENERATED FROM PYTHON SOURCE LINES 181-194
+.. GENERATED FROM PYTHON SOURCE LINES 183-185
 
 .. code-block:: Python
 
     preview_volume = volumes_by_arrangement["Nonoverlapping sphere pair"]
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 186-197
+
+.. code-block:: Python
 
     medium_figure = preview_volume.plot_3d(
         backend="plotly",
@@ -295,14 +328,14 @@ Show one finite input sample with its physical spatial axes.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 195-199
+.. GENERATED FROM PYTHON SOURCE LINES 198-202
 
 Three-dimensional directional phase density
 -------------------------------------------
 Inspect the pair's direction-space surface separately from the spatial
 angular comparisons above, without azimuth averaging.
 
-.. GENERATED FROM PYTHON SOURCE LINES 199-207
+.. GENERATED FROM PYTHON SOURCE LINES 202-210
 
 .. code-block:: Python
 
@@ -328,7 +361,7 @@ angular comparisons above, without azimuth averaging.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 5.101 seconds)
+   **Total running time of the script:** (0 minutes 2.742 seconds)
 
 
 .. _sphx_glr_download_auto_examples_structured_media_theory_directional_interference.py:

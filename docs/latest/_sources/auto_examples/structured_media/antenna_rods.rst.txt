@@ -108,7 +108,7 @@ Directional scattering
 This finite rod is solved with the first Born order. The result describes
 dielectric scattering from the voxelized rod, not a conducting antenna.
 
-.. GENERATED FROM PYTHON SOURCE LINES 63-90
+.. GENERATED FROM PYTHON SOURCE LINES 63-79
 
 .. code-block:: Python
 
@@ -127,6 +127,17 @@ dielectric scattering from the voxelized rod, not a conducting antenna.
     )
 
     cross_section = result.differential_cross_section.to("nanometer**2 / steradian")
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 80-91
+
+.. code-block:: Python
 
     scattering_figure, scattering_axis = plt.subplots(figsize=(7, 4), layout="constrained")
 
@@ -154,7 +165,7 @@ dielectric scattering from the voxelized rod, not a conducting antenna.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.300 seconds)
+   **Total running time of the script:** (0 minutes 0.172 seconds)
 
 
 .. _sphx_glr_download_auto_examples_structured_media_antenna_rods.py:

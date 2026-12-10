@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:13.584** total execution time for 6 files **from auto_examples/validation**:
+**00:07.886** total execution time for 6 files **from auto_examples/validation**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_validation_convergence_reports.py` (``convergence_reports.py``)
-     - 00:08.936
+     - 00:05.233
      - 0.0
    * - :ref:`sphx_glr_auto_examples_validation_absorbing_sphere_balance.py` (``absorbing_sphere_balance.py``)
-     - 00:01.469
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_validation_angular_convergence.py` (``angular_convergence.py``)
-     - 00:01.049
+     - 00:00.928
      - 0.0
    * - :ref:`sphx_glr_auto_examples_validation_finite_size_comparison.py` (``finite_size_comparison.py``)
-     - 00:00.962
+     - 00:00.537
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_validation_angular_convergence.py` (``angular_convergence.py``)
+     - 00:00.494
      - 0.0
    * - :ref:`sphx_glr_auto_examples_validation_ensemble_sampling.py` (``ensemble_sampling.py``)
-     - 00:00.812
+     - 00:00.477
      - 0.0
    * - :ref:`sphx_glr_auto_examples_validation_grid_refinement.py` (``grid_refinement.py``)
-     - 00:00.356
+     - 00:00.216
      - 0.0

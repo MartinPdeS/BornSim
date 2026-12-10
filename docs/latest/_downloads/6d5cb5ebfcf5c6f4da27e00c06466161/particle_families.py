@@ -50,6 +50,7 @@ ellipsoid = EllipsoidMedium(
 # sampled at voxel centres, so its thickness must be resolved by the grid.
 core_shell_volume = core_shell.to_volume(grid=grid)
 
+# %%
 core_shell_figure = core_shell_volume.plot_3d(
     backend="plotly",
     mode="volume",
@@ -68,6 +69,7 @@ if "--no-browser" not in sys.argv:
 # is tilted about y; no voxel-array rotation or interpolation is performed.
 ellipsoid_volume = ellipsoid.to_volume(grid=grid)
 
+# %%
 ellipsoid_figure = ellipsoid_volume.plot_3d(
     backend="plotly",
     mode="volume",
@@ -94,6 +96,7 @@ solver = Solver(
 
 angles = np.linspace(0, 180, 121) * ureg.degree
 
+# %%
 figure, axis = plt.subplots(layout="constrained")
 
 for label, volume in (("Core–shell", core_shell_volume), ("Ellipsoid", ellipsoid_volume)):

@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Explicit refinement studies and equation residuals &#8212; BornSim 0.11.3 documentation</title>
+    <title>Explicit refinement studies and equation residuals &#8212; BornSim 0.11.4 documentation</title>
   
   
   
@@ -46,7 +46,7 @@
   <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
 <link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../_static/documentation_options.js?v=3a2a84c0"></script>
+    <script src="../../_static/documentation_options.js?v=d209c570"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
@@ -55,7 +55,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://raw.githubusercontent.com/MartinPdeS/BornSim/documentation_page/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.11.3';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.11.4';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             true;
         </script>
@@ -68,7 +68,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.11.3" />
+  <meta name="docsearch:version" content="0.11.4" />
   
     
     <script src="../../_static/searchtools.js"></script>
@@ -163,8 +163,8 @@
       
     
     
-    <img src="../../_static/logo.png" class="logo__image only-light" alt="BornSim 0.11.3 documentation - Home"/>
-    <img src="../../_static/logo-dark.png" class="logo__image only-dark pst-js-only" alt="BornSim 0.11.3 documentation - Home"/>
+    <img src="../../_static/logo.png" class="logo__image only-light" alt="BornSim 0.11.4 documentation - Home"/>
+    <img src="../../_static/logo-dark.png" class="logo__image only-dark pst-js-only" alt="BornSim 0.11.4 documentation - Home"/>
   
   
 </a></div>
@@ -611,8 +611,18 @@ staircase geometry or missing physical effects.</p>
 </span><a class="sphx-glr-backref-module-bornsim sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../api.html#bornsim.convergence.ConvergenceReport" title="bornsim.ConvergenceReport"><span class="n">report</span></a> <span class="o">=</span> <a class="sphx-glr-backref-module-bornsim sphx-glr-backref-type-py-class reference internal" href="../../api.html#bornsim.convergence.ConvergenceReport" title="bornsim.ConvergenceReport"><span class="n">ConvergenceReport</span></a><span class="p">(</span><span class="n">results</span><span class="o">=</span><span class="nb">tuple</span><span class="p">(</span><span class="n">order_results</span><span class="p">)</span><span class="p">,</span> <span class="n">labels</span><span class="o">=</span><span class="p">(</span><span class="s2">&quot;</span><span class="s2">Order 1</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">Order 2</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">Order 3</span><span class="s2">&quot;</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">Order 4</span><span class="s2">&quot;</span><span class="p">)</span><span class="p">)</span><span class="w">
 </span><span class="w">
 </span><span class="nb">print</span><span class="p">(</span><a class="sphx-glr-backref-module-bornsim sphx-glr-backref-type-py-method reference internal" href="../../api.html#bornsim.convergence.ConvergenceReport.summary" title="bornsim.ConvergenceReport.summary"><span class="n">report</span><span class="o">.</span><span class="n">summary</span></a><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w">
-</span><span class="w">
-</span><span class="n">figure</span><span class="p">,</span> <span class="n">axis</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">layout</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">constrained</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
+</span></pre></div></div>
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>Observable stability (not a physical-validity certificate):
+Order 1: mu_s=3.72872 m^-1, mu_a=1608.3866197946693, residual=3.604774718193159e-06, stable=False
+Order 2: mu_s=3.71372 m^-1, mu_a=1602.0219596880988, residual=1.1563284751113575e-08, stable=True
+  Changes: {'mu_s': 0.004022791563443326, 'mu_a': 0.003957170513755569, 'g': 4.3278253315841286e-05, 'phase_l1': 6.759171247849403e-05}
+Order 3: mu_s=3.71376 m^-1, mu_a=1602.0363469373933, residual=5.3320129528529805e-11, stable=True
+  Changes: {'mu_s': 9.03701050255426e-06, 'mu_a': 8.98060104690545e-06, 'g': 6.889289475703331e-08, 'phase_l1': 1.1635563432826566e-07}
+Order 4: mu_s=3.71376 m^-1, mu_a=1602.0363104122728, residual=3.067321596781078e-13, stable=True
+  Changes: {'mu_s': 2.268242453929161e-08, 'mu_a': 2.279918343877665e-08, 'g': 9.268708023313366e-11, 'phase_l1': 2.0384946816435508e-10}
+</pre></div>
+</div>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span class="n">figure</span><span class="p">,</span> <span class="n">axis</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">layout</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">constrained</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
 </span><span class="w">
 </span><span class="n">axis</span><span class="o">.</span><span class="n">semilogy</span><span class="p">(</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span><span class="p">,</span> <span class="n">order_results</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">residual_norms</span><span class="o">.</span><span class="n">magnitude</span><span class="p">,</span> <span class="s2">&quot;</span><span class="s2">o-</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
 </span><span class="w">
@@ -620,17 +630,7 @@ staircase geometry or missing physical effects.</p>
 </span><span class="w">
 </span><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
-<img src="../../_images/sphx_glr_convergence_reports_001.png" srcset="../../_images/sphx_glr_convergence_reports_001.png" alt="convergence reports" class = "sphx-glr-single-img"/><div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>Observable stability (not a physical-validity certificate):
-Order 1: mu_s=3.72872 m^-1, mu_a=1608.3866197946693, residual=3.604774718193159e-06, stable=False
-Order 2: mu_s=3.71372 m^-1, mu_a=1602.0219596880988, residual=1.1563284751113575e-08, stable=True
-  Changes: {'mu_s': 0.004022791563443326, 'mu_a': 0.003957170513755569, 'g': 4.3278253315841286e-05, 'phase_l1': 6.759171247849403e-05}
-Order 3: mu_s=3.71376 m^-1, mu_a=1602.0363469373933, residual=5.3320129528529805e-11, stable=True
-  Changes: {'mu_s': 9.03701050255426e-06, 'mu_a': 8.98060104690545e-06, 'g': 6.889289475703331e-08, 'phase_l1': 1.1635563432826566e-07}
-Order 4: mu_s=3.71376 m^-1, mu_a=1602.0363104122728, residual=3.067321596781078e-13, stable=True
-  Changes: {'mu_s': 2.268242453929161e-08, 'mu_a': 2.279918343877665e-08, 'g': 9.268708717202756e-11, 'phase_l1': 2.0384946816435508e-10}
-</pre></div>
-</div>
-</section>
+<img src="../../_images/sphx_glr_convergence_reports_001.png" srcset="../../_images/sphx_glr_convergence_reports_001.png" alt="convergence reports" class = "sphx-glr-single-img"/></section>
 <section id="grid-refinement-at-fixed-box-size">
 <h2>Grid refinement at fixed box size<a class="headerlink" href="#grid-refinement-at-fixed-box-size" title="Link to this heading">#</a></h2>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><a class="sphx-glr-backref-module-bornsim sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../api.html#bornsim.solver.Solver" title="bornsim.Solver"><span class="n">solver</span></a> <span class="o">=</span> <a class="sphx-glr-backref-module-bornsim sphx-glr-backref-type-py-class reference internal" href="../../api.html#bornsim.solver.Solver" title="bornsim.Solver"><span class="n">Solver</span></a><span class="p">(</span><a class="sphx-glr-backref-module-bornsim sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../api.html#bornsim.source.Source" title="bornsim.Source"><span class="n">source</span></a><span class="o">=</span><a class="sphx-glr-backref-module-bornsim sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../api.html#bornsim.source.Source" title="bornsim.Source"><span class="n">source</span></a><span class="p">,</span> <span class="n">order</span><span class="o">=</span><span class="mi">4</span><span class="p">)</span><span class="w">
@@ -651,9 +651,9 @@ Order 4: mu_s=3.71376 m^-1, mu_a=1602.0363104122728, residual=3.067321596781078e
 <div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>Observable stability (not a physical-validity certificate):
 8 cubed: mu_s=4.15801 m^-1, mu_a=1699.357783767117, residual=3.592210578621519e-13, stable=False
 12 cubed: mu_s=3.71376 m^-1, mu_a=1602.0363104122728, residual=3.067321596781078e-13, stable=False
-  Changes: {'mu_s': 0.1068422017815386, 'mu_a': 0.05726956046836893, 'g': 0.0020231708661912276, 'phase_l1': 0.0028749802176079443}
+  Changes: {'mu_s': 0.1068422017815386, 'mu_a': 0.05726956046836893, 'g': 0.0020231708661912415, 'phase_l1': 0.0028749802176079443}
 16 cubed: mu_s=3.29636 m^-1, mu_a=1506.1453668356592, residual=2.5253191594829603e-13, stable=False
-  Changes: {'mu_s': 0.11239269212642004, 'mu_a': 0.05985566179329403, 'g': 0.0017421543475186485, 'phase_l1': 0.0024629458375026946}
+  Changes: {'mu_s': 0.11239269212642004, 'mu_a': 0.05985566179329403, 'g': 0.0017421543475186346, 'phase_l1': 0.0024629458375026946}
 </pre></div>
 </div>
 </section>
@@ -673,9 +673,9 @@ Order 4: mu_s=3.71376 m^-1, mu_a=1602.0363104122728, residual=3.067321596781078e
 <div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>Observable stability (not a physical-validity certificate):
 16 x 16: mu_s=3.71376 m^-1, mu_a=1602.0363104122728, residual=3.067321596781078e-13, stable=False
 24 x 24: mu_s=3.71376 m^-1, mu_a=1602.0363104122728, residual=3.067321596781078e-13, stable=True
-  Changes: {'mu_s': 7.174771485410794e-16, 'mu_a': 0.0, 'g': 3.469446951953614e-17, 'phase_l1': 7.414988375534874e-16}
+  Changes: {'mu_s': 7.174771485410794e-16, 'mu_a': 0.0, 'g': 4.163336342344337e-17, 'phase_l1': 7.414988375534874e-16}
 32 x 32: mu_s=3.71376 m^-1, mu_a=1602.0363104122728, residual=3.067321596781078e-13, stable=True
-  Changes: {'mu_s': 0.0, 'mu_a': 0.0, 'g': 9.71445146547012e-17, 'phase_l1': 3.011906932774793e-16}
+  Changes: {'mu_s': 0.0, 'mu_a': 0.0, 'g': 8.326672684688674e-17, 'phase_l1': 3.011906932774793e-16}
 </pre></div>
 </div>
 </section>
@@ -701,7 +701,7 @@ stable instead; this illustrates why a generic stability flag needs context.</p>
 Box 16 cubed: scattering area = 0.0064173708348157195 nanometer ** 2, absorption area = 2.768318744392408 nanometer ** 2
 </pre></div>
 </div>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 8.936 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 5.233 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-auto-examples-validation-convergence-reports-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../../_downloads/4d2af60ebc0903a10b467b4ae5beb387/convergence_reports.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">convergence_reports.ipynb</span></code></a></p>
