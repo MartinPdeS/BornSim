@@ -1,12 +1,12 @@
 .. title:: BornSim
 
-.. image:: _static/logo.png
+.. image:: ../images/logo-light.svg
    :alt: BornSim — Born scattering simulations
    :align: center
    :width: 520px
    :class: only-light
 
-.. image:: _static/logo-dark.png
+.. image:: ../images/logo-dark.svg
    :alt: BornSim — Born scattering simulations
    :align: center
    :width: 520px

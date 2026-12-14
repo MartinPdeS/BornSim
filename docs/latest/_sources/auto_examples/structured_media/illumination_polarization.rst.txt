@@ -171,7 +171,7 @@ or Cartesian projections are needed.
     Circular, oblique: third-order cross section = 0.8675661587157821 nanometer ** 2
     Circular, oblique: third-order anisotropy relative to its beam = 0.131010764143171 dimensionless
     Elliptical, oblique: third-order cross section = 0.8768306193576978 nanometer ** 2
-    Elliptical, oblique: third-order anisotropy relative to its beam = 0.13034631665706156 dimensionless
+    Elliptical, oblique: third-order anisotropy relative to its beam = 0.13034631665706153 dimensionless
 
 
 
@@ -246,7 +246,7 @@ analyzer before squaring to study polarization-resolved detection.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 1.127 seconds)
+   **Total running time of the script:** (0 minutes 1.839 seconds)
 
 
 .. _sphx_glr_download_auto_examples_structured_media_illumination_polarization.py:
