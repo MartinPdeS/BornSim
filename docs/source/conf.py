@@ -21,7 +21,7 @@ globals().update(
         version="auto",
         author=author,
         repository=repository,
-        logo="_static/logo.png",
+        logo="../images/logo-light.svg",
         logo_text="",
         favicon="_static/favicon.png",
         gallery_options={
@@ -54,8 +54,8 @@ html_theme_options["footer_start"] = ["copyright", "project-links"]
 html_theme_options["header_links_before_dropdown"] = 5
 templates_path = ["_templates"]
 html_theme_options["logo"] = {
-    "image_light": "_static/logo.png",
-    "image_dark": "_static/logo-dark.png",
+    "image_light": "../images/logo-light.svg",
+    "image_dark": "../images/logo-dark.svg",
 }
 
 
