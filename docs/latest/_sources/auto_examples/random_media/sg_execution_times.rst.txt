@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:04.289** total execution time for 6 files **from auto_examples/random_media**:
+**00:04.364** total execution time for 6 files **from auto_examples/random_media**:
 
 .. container::
 
@@ -33,19 +33,19 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_random_media_wavelength_dependence.py` (``wavelength_dependence.py``)
-     - 00:01.540
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_random_media_theory_random_fields.py` (``theory_random_fields.py``)
-     - 00:00.862
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_random_media_covariance_models.py` (``covariance_models.py``)
-     - 00:00.808
+     - 00:01.653
      - 0.0
    * - :ref:`sphx_glr_auto_examples_random_media_phase_function.py` (``phase_function.py``)
-     - 00:00.757
+     - 00:00.829
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_random_media_theory_random_fields.py` (``theory_random_fields.py``)
+     - 00:00.811
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_random_media_covariance_models.py` (``covariance_models.py``)
+     - 00:00.734
      - 0.0
    * - :ref:`sphx_glr_auto_examples_random_media_random_medium.py` (``random_medium.py``)
-     - 00:00.274
+     - 00:00.289
      - 0.0
    * - :ref:`sphx_glr_auto_examples_random_media_random_spheres.py` (``random_spheres.py``)
      - 00:00.048

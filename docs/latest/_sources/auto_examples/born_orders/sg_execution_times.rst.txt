@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:04.196** total execution time for 6 files **from auto_examples/born_orders**:
+**00:04.354** total execution time for 6 files **from auto_examples/born_orders**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_born_orders_contrast_sensitivity.py` (``contrast_sensitivity.py``)
-     - 00:01.867
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_born_orders_compare_orders.py` (``compare_orders.py``)
-     - 00:00.602
+     - 00:01.939
      - 0.0
    * - :ref:`sphx_glr_auto_examples_born_orders_absorbing_random_medium.py` (``absorbing_random_medium.py``)
-     - 00:00.589
+     - 00:00.640
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_born_orders_compare_orders.py` (``compare_orders.py``)
+     - 00:00.626
      - 0.0
    * - :ref:`sphx_glr_auto_examples_born_orders_wavelength_corrections.py` (``wavelength_corrections.py``)
-     - 00:00.511
+     - 00:00.506
      - 0.0
    * - :ref:`sphx_glr_auto_examples_born_orders_coupled_spheres.py` (``coupled_spheres.py``)
-     - 00:00.393
+     - 00:00.404
      - 0.0
    * - :ref:`sphx_glr_auto_examples_born_orders_born_interference.py` (``born_interference.py``)
-     - 00:00.233
+     - 00:00.240
      - 0.0
