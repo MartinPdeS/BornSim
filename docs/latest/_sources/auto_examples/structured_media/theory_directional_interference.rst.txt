@@ -361,7 +361,7 @@ angular comparisons above, without azimuth averaging.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 3.595 seconds)
+   **Total running time of the script:** (0 minutes 4.112 seconds)
 
 
 .. _sphx_glr_download_auto_examples_structured_media_theory_directional_interference.py:
