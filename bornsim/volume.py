@@ -2,6 +2,7 @@
 
 from copy import deepcopy
 from dataclasses import dataclass, field
+from importlib.resources import files
 import matplotlib.pyplot as plt
 import numpy as np
 import plotly.graph_objects as go
@@ -16,6 +17,39 @@ from .units import NoUnit, Quantity, Scalar, validate_annotation
 if TYPE_CHECKING:
     from matplotlib.figure import Figure as MatplotlibFigure
     from plotly.graph_objects import Figure as PlotlyFigure
+
+
+class _SpatialFigure(go.Figure):
+    """Attach camera-aware depth ordering to HTML plots of scalar levels."""
+
+    def _depth_scripts(self, *, scripts: str | list[str] | None) -> list[str]:
+        """Preserve caller-provided scripts when adding the depth handler."""
+        result = [scripts] if isinstance(scripts, str) else list(scripts or [])
+        if any(isinstance(trace.meta, dict) and trace.meta.get("bornsim_levels") for trace in self.data):
+            script = files("bornsim").joinpath("surface_depth.js").read_text(encoding="utf-8")
+            result.insert(0, script)
+        return result
+
+    def write_html(self, *args: Any, **kwargs: Any) -> None:
+        """Write interactive HTML with Plotly's standard export options."""
+        if len(args) > 5:
+            args = (*args[:5], self._depth_scripts(scripts=args[5]), *args[6:])
+        else:
+            kwargs["post_script"] = self._depth_scripts(scripts=kwargs.get("post_script"))
+        super().write_html(*args, **kwargs)
+
+    def to_html(self, *args: Any, **kwargs: Any) -> str:
+        """Return interactive HTML with Plotly's standard export options."""
+        if len(args) > 4:
+            args = (*args[:4], self._depth_scripts(scripts=args[4]), *args[5:])
+        else:
+            kwargs["post_script"] = self._depth_scripts(scripts=kwargs.get("post_script"))
+        return super().to_html(*args, **kwargs)
+
+    def show(self, *args: Any, **kwargs: Any) -> None:
+        """Show the figure with depth correction on HTML-capable renderers."""
+        kwargs["post_script"] = self._depth_scripts(scripts=kwargs.get("post_script"))
+        super().show(*args, **kwargs)
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -642,11 +676,12 @@ class Volume:
                 colorbar=colorbar,
                 caps={"x_show": caps, "y_show": caps, "z_show": caps},
                 hovertemplate=hover,
+                meta={"bornsim_levels": opacity_scale == "uniform"},
                 **opacity_options,
             )
         ]
 
-        figure = go.Figure(data=traces)
+        figure = _SpatialFigure(data=traces)
 
         if structured and labels is not None:
             spacing = float(self.spacing.to(length_unit).magnitude)

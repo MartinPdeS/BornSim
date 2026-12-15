@@ -43,6 +43,9 @@ documentation = [
 ]
 dev = ["martinpdes-maintenance[quality,dev]"]
 
+[tool.setuptools.package-data]
+bornsim = ["surface_depth.js"]
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["bornsim", "bornsim.*"]

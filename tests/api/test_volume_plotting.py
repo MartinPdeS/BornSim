@@ -125,6 +125,9 @@ def test_explicit_plotly_values_coordinates_units_and_levels(mode, trace_type):
     trace = figure.data[0]
 
     assert trace.type == trace_type
+    html = figure.to_html(include_plotlyjs=False, post_script="console.log('ready')")
+    assert html.count("plot.on('plotly_relayout', scheduleDepth)") == 1
+    assert "console.log('ready')" in html
 
     np.testing.assert_allclose(trace.x, volume.positions[..., 0].ravel() * 1000000.0)
 
@@ -183,6 +186,7 @@ def test_increasing_volume_opacity_preserves_absolute_refractive_index_and_sampl
 
     np.testing.assert_array_equal(volume.delta_refractive_index, original)
 
+    assert "scheduleDepth" not in figure.to_html(include_plotlyjs=False)
     np.testing.assert_allclose(trace.opacityscale, [[0, 0], [1, 1]])
 
     assert trace.opacity == 0.2
