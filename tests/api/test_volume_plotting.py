@@ -295,7 +295,7 @@ def test_structured_medium_and_html_export(tmp_path):
         {"length_unit": "not_a_unit"},
         {"surface_count": 0},
         {"surface_count": True},
-        {"opacity": 0},
+        {"opacity": -0.01},
         {"opacity": np.nan},
         {"opacity": 2},
         {"opacity": [0.1]},
@@ -343,3 +343,40 @@ def test_backend_mode_contract_is_explicit(settings):
 def test_plot_3d_no_longer_accepts_slice_indices():
     with pytest.raises(TypeError, match="slice_indices"):
         sample().plot_3d(slice_indices=(0, 0, 0))
+
+
+def test_closed_voxel_faces_and_outline_follow_opacity() -> None:
+    """Check a single resolved voxel at two nanometer spacing."""
+    grid = Grid(
+        shape=(3, 5, 3),
+        spacing=2 * ureg.nanometer,
+    )
+    sphere = Sphere(
+        centre=(0, 2, 0) * ureg.nanometer,
+        radius=0.8 * ureg.nanometer,
+        refractive_index=1.42,
+    )
+    medium = StructuredMedium()
+    medium.add_background(refractive_index=1.33)
+    medium.add_structures(sphere)
+    volume = medium.to_volume(grid=grid)
+    figure = volume.plot_3d(
+        field="refractive_index",
+        opacity=1,
+    )
+    contours, outline, solid = figure.data
+    assert contours.visible is False
+    assert solid.visible and solid.flatshading and solid.opacity == 1
+    assert len(solid.i) == 12
+    np.testing.assert_allclose(solid.intensity, 1.42)
+    assert np.isnan(outline.x).sum() == 12
+    for coordinates, center in zip((outline.x, outline.y, outline.z), (0, 2, 0), strict=True):
+        assert np.nanmin(coordinates) == pytest.approx(center - 1)
+        assert np.nanmax(coordinates) == pytest.approx(center + 1)
+
+    slider = figure.layout.sliders[1]
+    assert list(slider.steps[-1].args[0]["visible"]) == [False, True, True]
+    assert list(slider.steps[0].args[0]["opacity"]) == [0, 0, 1]
+    hidden = volume.plot_3d(opacity=0)
+    assert hidden.data[0].opacity == hidden.data[1].opacity == 0
+    assert not hidden.data[2].visible

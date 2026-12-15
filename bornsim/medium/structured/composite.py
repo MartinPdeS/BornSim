@@ -362,7 +362,7 @@ class StructuredMedium(Medium):
             contrast = background.delta_refractive_index.copy()
             extinction = np.array(background.extinction_coefficient, copy=True)
 
-        occupied = np.zeros(grid.shape, dtype=bool)
+        region_labels = np.zeros(grid.shape, dtype=np.int32)
 
         for region_index, region in enumerate(self.regions):
             if self.warn_on_clipping and self._is_clipped(region=region, grid=grid):
@@ -374,6 +374,8 @@ class StructuredMedium(Medium):
 
             mask = region.mask(positions=positions)
 
+            occupied = region_labels != 0
+
             if self.overlap == "error" and np.any(mask & occupied):
                 raise ValueError(f"Region {region_index} overlaps existing structures at voxel centres.")
 
@@ -382,7 +384,7 @@ class StructuredMedium(Medium):
             contrast[selected] = region.refractive_index - self.background_refractive_index
             extinction[selected] = region.material.extinction_coefficient
 
-            occupied |= mask
+            region_labels[selected] = region_index + 1
 
         if self._fluctuations is not None:
             fluctuation_field = self._fluctuations.to_volume(
@@ -395,6 +397,7 @@ class StructuredMedium(Medium):
 
         return Volume(
             delta_refractive_index=contrast,
+            _region_labels=region_labels,
             extinction_coefficient=extinction,
             grid=grid,
             background_refractive_index=self.background_refractive_index,

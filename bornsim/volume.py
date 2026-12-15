@@ -45,6 +45,7 @@ class Volume:
     medium: Medium | None = None
     seed: int | None = None
     extinction_coefficient: np.ndarray | float = 0.0
+    _region_labels: np.ndarray | None = field(default=None, repr=False, compare=False)
     _medium_metadata: dict[str, object] | None = field(init=False, default=None, repr=False, compare=False)
 
     def __post_init__(self) -> None:
@@ -110,6 +111,13 @@ class Volume:
             "_medium_metadata",
             deepcopy(self.medium.metadata) if self.medium is not None else None,
         )
+
+        if self._region_labels is not None:
+            labels = np.array(self._region_labels, dtype=np.int32, copy=True)
+            if labels.shape != grid.shape:
+                raise ValueError("Region labels must match the voxel grid.")
+            labels.setflags(write=False)
+            object.__setattr__(self, "_region_labels", labels)
 
         data.setflags(write=False)
 
@@ -428,7 +436,7 @@ class Volume:
             browser rendering cost. Used only by Plotly volume and isosurface modes.
             An interactive density slider adjusts this display setting.
         opacity : float, optional
-            Initial surface opacity in (0, 1]. Default is 0.12 for volumes
+            Initial surface opacity in [0, 1]. Default is 0.12 for volumes
             and 0.5 for isosurfaces. Plotly volumes
             include an opacity slider, with zero available to hide the field.
         opacity_scale : {'uniform', 'increasing'}, optional
@@ -451,6 +459,11 @@ class Volume:
 
         Notes
         -----
+        Dark edges mark changes of face direction on resolved voxel regions.
+        With uniform opacity at one, structured volumes show closed, flat
+        voxel faces instead of interpolated contours. The density control
+        applies only to contours. Zero hides both the field and the edges.
+
         Plotly contours interpolate between voxel centres and are visualization
         aids, not exact curved interfaces or a replacement for grid refinement.
         Aspect ratio follows physical dimensions. All voxels are retained, with
@@ -489,12 +502,12 @@ class Volume:
             opacity = 0.12 if mode == "volume" else 0.5
 
         if isinstance(opacity, (bool, np.bool_)) or not isinstance(opacity, (int, float, np.integer, np.floating)):
-            raise ValueError("opacity must be finite and in (0, 1].")
+            raise ValueError("opacity must be finite and in [0, 1].")
 
         alpha = float(opacity)
 
-        if not np.isfinite(alpha) or not 0 < alpha <= 1:
-            raise ValueError("opacity must be finite and in (0, 1].")
+        if not np.isfinite(alpha) or not 0 <= alpha <= 1:
+            raise ValueError("opacity must be finite and in [0, 1].")
 
         spacing = self._plot_spacing(length_unit=length_unit)
 
@@ -603,6 +616,14 @@ class Volume:
 
         opacity_options = {"opacityscale": [[0, 0], [1, 1]]} if opacity_scale == "increasing" else {}
 
+        colorscale = DIVERGING_COLORS if field == "delta_refractive_index" else SEQUENTIAL_COLORS
+        lighting = {"ambient": 0.8, "diffuse": 0.45, "specular": 0, "fresnel": 0}
+        labels = self._region_labels
+        structured = labels is not None and bool(np.any(labels))
+        solid_mode = mode == "volume" and opacity_scale == "uniform"
+        opaque = solid_mode and opacity == 1
+        caps = opaque and not structured
+
         traces = [
             trace(
                 x=positions[..., 0].ravel(),
@@ -615,9 +636,11 @@ class Volume:
                 cmax=color_high,
                 surface_count=surface_count,
                 opacity=opacity,
-                colorscale=DIVERGING_COLORS if field == "delta_refractive_index" else SEQUENTIAL_COLORS,
+                colorscale=colorscale,
+                lighting=lighting,
+                visible=not (opaque and structured),
                 colorbar=colorbar,
-                caps={"x_show": False, "y_show": False, "z_show": False},
+                caps={"x_show": caps, "y_show": caps, "z_show": caps},
                 hovertemplate=hover,
                 **opacity_options,
             )
@@ -625,9 +648,95 @@ class Volume:
 
         figure = go.Figure(data=traces)
 
+        if structured and labels is not None:
+            spacing = float(self.spacing.to(length_unit).magnitude)
+            half_shape = np.asarray(labels.shape) / 2
+            padded = np.pad(labels, 1)
+            directions = np.eye(3, dtype=int)
+            segments = []
+            quads = []
+            intensities = []
+
+            for axis in range(3):
+                # Around each grid edge, a flat interface varies in only one
+                # transverse direction. Retain corners and material junctions.
+                neighbors = np.moveaxis(padded, axis, 0)[1:-1]
+                first = neighbors[:, :-1, :-1]
+                second = neighbors[:, 1:, :-1]
+                third = neighbors[:, :-1, 1:]
+                fourth = neighbors[:, 1:, 1:]
+                turns = ((first != second) | (third != fourth)) & ((first != third) | (second != fourth))
+                starts = np.argwhere(np.moveaxis(turns, 0, axis))
+                edges = np.full((len(starts), 3, 3), np.nan)
+                edges[:, 0] = starts
+                edges[:, 1] = starts + directions[axis]
+                segments.append(edges)
+
+                if not solid_mode:
+                    continue
+
+                # Emit each exposed face once, using the adjacent material
+                # voxel for its field value. Internal faces are occluded.
+                occupied = neighbors[:, 1:-1, 1:-1] != 0
+                occupied = np.pad(occupied, ((1, 1), (0, 0), (0, 0)))
+                changes = np.diff(occupied.astype(np.int8), axis=0)
+                horizontal = directions[(axis + 1) % 3]
+                vertical = directions[(axis + 2) % 3]
+
+                for sign in (-1, 1):
+                    origins = np.argwhere(np.moveaxis(changes == sign, 0, axis))
+                    offsets = np.array([np.zeros(3, dtype=int), horizontal, horizontal + vertical, vertical])
+                    if sign == 1:
+                        offsets = offsets[::-1]
+                    quads.append(origins[:, None, :] + offsets)
+                    voxels = origins if sign == 1 else origins - directions[axis]
+                    intensities.append(values[tuple(voxels.T)])
+
+            lines = (np.concatenate(segments).reshape(-1, 3) - half_shape) * spacing
+            figure.add_trace(
+                go.Scatter3d(
+                    x=lines[:, 0],
+                    y=lines[:, 1],
+                    z=lines[:, 2],
+                    mode="lines",
+                    line={"color": NAVY, "width": 2},
+                    name="Voxel boundaries",
+                    opacity=0 if opacity == 0 else 1,
+                    showlegend=False,
+                    hoverinfo="skip",
+                )
+            )
+
+            if solid_mode:
+                vertices = (np.concatenate(quads).reshape(-1, 3) - half_shape) * spacing
+                corners = np.arange(len(vertices)).reshape(-1, 4)
+                triangles = corners[:, [0, 1, 2, 0, 2, 3]].reshape(-1, 3)
+                figure.add_trace(
+                    go.Mesh3d(
+                        x=vertices[:, 0],
+                        y=vertices[:, 1],
+                        z=vertices[:, 2],
+                        i=triangles[:, 0],
+                        j=triangles[:, 1],
+                        k=triangles[:, 2],
+                        intensity=np.repeat(np.concatenate(intensities), 2),
+                        intensitymode="cell",
+                        colorscale=colorscale,
+                        cmin=color_low,
+                        cmax=color_high,
+                        colorbar=colorbar,
+                        hovertemplate=hover.replace("%{value", "%{intensity"),
+                        visible=opaque,
+                        flatshading=True,
+                        lighting=lighting,
+                        opacity=1,
+                        showlegend=False,
+                    )
+                )
+
         density_values = sorted({1, 2, 4, 6, 8, 12, 16, 24, 32, surface_count})
 
-        sliders = [
+        sliders: list[dict[str, Any]] = [
             {
                 "active": density_values.index(surface_count),
                 "currentvalue": {"font": {"size": 12, "color": NAVY}, "prefix": "Iso-surface density: "},
@@ -641,10 +750,7 @@ class Volume:
                 "bgcolor": "white",
                 "bordercolor": "#dce5ed",
                 "borderwidth": 0,
-                "steps": [
-                    {"label": str(value), "method": "restyle", "args": [{"surface.count": value}, [0]]}
-                    for value in density_values
-                ],
+                "steps": [{"label": str(value), "method": "restyle", "args": [{"surface.count": value}, [0]]} for value in density_values],
             }
         ]
 
@@ -667,9 +773,7 @@ class Volume:
                     "borderwidth": 0,
                     "steps": [
                         {
-                            "label": f"{value:.2f}"
-                            if value == opacity or np.isclose(value * 4, round(value * 4))
-                            else "",
+                            "label": f"{value:.2f}" if value == opacity or np.isclose(value * 4, round(value * 4)) else "",
                             "method": "restyle",
                             "args": [{"opacity": value}, [0]],
                         }
@@ -677,6 +781,17 @@ class Volume:
                     ],
                 }
             )
+
+        if mode == "volume":
+            for value, step in zip(opacity_values, sliders[1]["steps"], strict=True):
+                if structured:
+                    settings: dict[str, Any] = {"opacity": [value, float(value > 0)]}
+                    if solid_mode:
+                        settings["opacity"].append(1)
+                        settings["visible"] = [value < 1, True, value == 1]
+                    step["args"] = [settings, list(range(len(figure.data)))]
+                elif solid_mode:
+                    step["args"][0].update({f"caps.{axis}.show": value == 1 for axis in "xyz"})
 
         figure.update_layout(
             template="plotly_white",

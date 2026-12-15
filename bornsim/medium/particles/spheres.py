@@ -198,13 +198,17 @@ class RandomSphereMedium(Medium):
 
         delta_refractive_index = np.zeros(grid.shape)
 
-        for sphere_center in sphere_centers:
+        region_labels = np.zeros(grid.shape, dtype=np.int32)
+
+        for number, sphere_center in enumerate(sphere_centers, start=1):
             sphere_mask = np.sum((positions - sphere_center) ** 2, axis=-1) <= self.radius**2
 
+            region_labels[sphere_mask] = number
             delta_refractive_index[sphere_mask] = self.sphere_refractive_index - self.background_refractive_index
 
         return Volume(
             delta_refractive_index=delta_refractive_index,
+            _region_labels=region_labels,
             background_refractive_index=self.background_refractive_index,
             grid=grid,
             medium=self,

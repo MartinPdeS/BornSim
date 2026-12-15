@@ -89,6 +89,7 @@ class EllipsoidMedium(Medium):
 
         return Volume(
             delta_refractive_index=volume.delta_refractive_index,
+            _region_labels=volume._region_labels,
             background_refractive_index=self.background_refractive_index,
             grid=grid,
             medium=self,

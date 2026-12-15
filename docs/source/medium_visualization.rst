@@ -20,6 +20,20 @@ sequential palette. Signed refractive-index fluctuations use a symmetric
 navy-to-gold diverging scale. BornSim retains its Cartesian orientation rather
 than MomentRT's downward depth axis.
 
+Opacity and voxel outlines
+--------------------------
+
+For structured media, dark lines follow the edges of resolved voxel regions.
+Clipping and overlap precedence are applied before drawing the edges.
+Set ``volume.plot_3d(opacity=1)`` or move the volume slider to one to see
+closed, matte voxel surfaces. The color of each exposed face comes from its
+voxel. Interior voxels are hidden. At intermediate opacity the density slider
+controls interpolated contours. Zero hides both the field and the outlines.
+
+For continuous fields without region labels, full opacity closes the contour
+view at the outer voxel centers. The explicit ``opacity_scale="increasing"``
+option retains its value-dependent transparency.
+
 Random-medium volumes
 ---------------------
 

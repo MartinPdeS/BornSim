@@ -447,7 +447,7 @@ mode is retained. The expected discrete normalized covariance is
 :math:`\operatorname{IFFT}(w/\overline w)`. Spectral truncation and finite box
 size change its relationship to the continuum covariance.
 
-.. figure:: auto_examples/random_media/images/sphx_glr_theory_random_fields_002.png
+.. figure:: auto_examples/random_media/images/sphx_glr_theory_random_fields_001.png
    :width: 85%
    :alt: Empirical covariance with standard-error bars from 32 independent fields, compared with discrete synthesis and continuum predictions.
 
