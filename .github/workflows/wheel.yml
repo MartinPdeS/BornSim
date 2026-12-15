@@ -1,0 +1,22 @@
+name: Wheel smoke test
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  wheel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Python and build tools
+        uses: MartinPdeS/MPSActions/actions/setup-python@v2
+        with:
+          python-version: "3.11"
+          install-command: python -m pip install --upgrade pip "martinpdes-maintenance[packaging]==0.2.5"
+      - run: python -m build --wheel
+      - run: python tools/check_wheel.py dist/*.whl

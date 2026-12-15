@@ -1,0 +1,24 @@
+name: Quality
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    uses: MartinPdeS/MPSActions/.github/workflows/run_quality.yml@v2
+    with:
+      install-command: >-
+        python -m pip install --upgrade pip && python -m pip install "martinpdes-maintenance[lint]==0.2.5"
+      quality-command: python -m ruff check bornsim tests
+
+  readme:
+    uses: MartinPdeS/MPSActions/.github/workflows/run_quality.yml@v2
+    with:
+      install-command: python -m pip install --upgrade pip && python -m pip install --group readme
+      quality-command: mps-maintenance readme --check

@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "BornSim"
+version = "0.11.8"
+description = "Vector Born-series scattering from continuous random dielectric media"
+readme = "README.rst"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [
+    {name = "Martin Poinsinet de Sivry-Houle", email = "martin.poinsinet.de.sivry@gmail.com"},
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+keywords = ["born approximation", "light scattering", "random media", "tissue optics"]
+dependencies = [
+    "numpy>=1.24,<3",
+    "TypedUnit>=0.6.0",
+    "pint>=0.24,<0.26",
+    "matplotlib>=3.7,<4",
+    "plotly>=6,<8",
+]
+
+[project.optional-dependencies]
+release = ["martinpdes-maintenance==0.2.5"]
+testing = ["martinpdes-maintenance[testing]==0.2.5"]
+test = ["BornSim[testing]"]
+documentation = [
+    "MartinPdeS-docs",
+]
+dev = ["martinpdes-maintenance[dev]==0.2.5"]
+
+[tool.setuptools.package-data]
+bornsim = ["surface_depth.js"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bornsim", "bornsim.*"]
+
+[tool.mypy]
+files = ["bornsim/polarization.py", "bornsim/convergence.py", "bornsim/directions.py", "bornsim/series.py", "bornsim/volume.py", "bornsim/green.py", "bornsim/ensemble.py", "bornsim/api.py", "bornsim/source.py", "bornsim/solver.py", "bornsim/results.py", "bornsim/plotting.py", "bornsim/plot_style.py", "bornsim/units.py", "bornsim/medium/base.py", "bornsim/medium/random_medium.py", "bornsim/medium/random_spheres.py", "bornsim/geometry.py", "bornsim/grid.py", "bornsim/sampling.py", "bornsim/angular_data.py", "bornsim/rotation.py", "bornsim/material.py", "bornsim/ensemble_sampling.py"]
+follow_imports = "silent"
+ignore_missing_imports = true
+check_untyped_defs = true
+
+[tool.mps-maintenance]
+version-file = "bornsim/_version.py"
+version-method = "literal"
+conda-recipe = "conda.recipe/meta.yaml"
+zenodo = ".zenodo.json"
+citation = "CITATION.cff"
+
+[project.urls]
+Documentation = "https://martinpdes.github.io/BornSim/docs/latest/"
+Repository = "https://github.com/MartinPdeS/BornSim"
+
+[dependency-groups]
+readme = ["martinpdes-maintenance==0.2.9"]
