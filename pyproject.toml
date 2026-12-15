@@ -35,13 +35,13 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-release = ["martinpdes-maintenance"]
-testing = ["martinpdes-maintenance[testing]"]
+release = ["martinpdes-maintenance==0.2.5"]
+testing = ["martinpdes-maintenance[testing]==0.2.5"]
 test = ["BornSim[testing]"]
 documentation = [
     "MartinPdeS-docs",
 ]
-dev = ["martinpdes-maintenance[quality,dev]"]
+dev = ["martinpdes-maintenance[dev]==0.2.5"]
 
 [tool.setuptools.package-data]
 bornsim = ["surface_depth.js"]
@@ -68,4 +68,4 @@ Documentation = "https://martinpdes.github.io/BornSim/docs/latest/"
 Repository = "https://github.com/MartinPdeS/BornSim"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance"]
+readme = ["martinpdes-maintenance==0.2.9"]
