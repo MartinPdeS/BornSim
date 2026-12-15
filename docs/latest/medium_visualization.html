@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Medium visualization &#8212; BornSim 0.11.5 documentation</title>
+    <title>Medium visualization &#8212; BornSim 0.11.6 documentation</title>
   
   
   
@@ -36,7 +36,7 @@
     <link rel="stylesheet" type="text/css" href="_static/sg_gallery-rendered-html.css?v=1277b6f3" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="_static/default.css" />
-    <link rel="stylesheet" type="text/css" href="_static/martinpdes_layout.css?v=d37d3476" />
+    <link rel="stylesheet" type="text/css" href="_static/martinpdes_layout.css?v=47ef99a5" />
     <link rel="stylesheet" type="text/css" href="_static/martinpdes_brand.css?v=0a4cfd6e" />
     <link rel="stylesheet" type="text/css" href="_static/layout.css?v=2e40c3ce" />
   
@@ -46,7 +46,7 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="_static/documentation_options.js?v=7b49b116"></script>
+    <script src="_static/documentation_options.js?v=5bf82bfd"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/sg-tags.js?v=d80f6fa4"></script>
@@ -56,7 +56,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://raw.githubusercontent.com/MartinPdeS/BornSim/documentation_page/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.11.5';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.11.6';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             true;
         </script>
@@ -70,7 +70,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.11.5" />
+  <meta name="docsearch:version" content="0.11.6" />
   
     
     <script src="_static/searchtools.js"></script>
@@ -165,8 +165,8 @@
       
     
     
-    <img src="_static/logo-light.svg" class="logo__image only-light" alt="BornSim 0.11.5 documentation - Home"/>
-    <img src="_static/logo-dark.svg" class="logo__image only-dark pst-js-only" alt="BornSim 0.11.5 documentation - Home"/>
+    <img src="_static/logo-light.svg" class="logo__image only-light" alt="BornSim 0.11.6 documentation - Home"/>
+    <img src="_static/logo-dark.svg" class="logo__image only-dark pst-js-only" alt="BornSim 0.11.6 documentation - Home"/>
   
   
 </a></div>
@@ -580,6 +580,18 @@ sequential palette. Signed refractive-index fluctuations use a symmetric
 navy-to-gold diverging scale. BornSim retains its Cartesian orientation rather
 than MomentRT’s downward depth axis.</p>
 </section>
+<section id="opacity-and-voxel-outlines">
+<h2>Opacity and voxel outlines<a class="headerlink" href="#opacity-and-voxel-outlines" title="Link to this heading">#</a></h2>
+<p>For structured media, dark lines follow the edges of resolved voxel regions.
+Clipping and overlap precedence are applied before drawing the edges.
+Set <code class="docutils literal notranslate"><span class="pre">volume.plot_3d(opacity=1)</span></code> or move the volume slider to one to see
+closed, matte voxel surfaces. The color of each exposed face comes from its
+voxel. Interior voxels are hidden. At intermediate opacity the density slider
+controls interpolated contours. Zero hides both the field and the outlines.</p>
+<p>For continuous fields without region labels, full opacity closes the contour
+view at the outer voxel centers. The explicit <code class="docutils literal notranslate"><span class="pre">opacity_scale=&quot;increasing&quot;</span></code>
+option retains its value-dependent transparency.</p>
+</section>
 <section id="random-medium-volumes">
 <h2>Random-medium volumes<a class="headerlink" href="#random-medium-volumes" title="Link to this heading">#</a></h2>
 <p>The previews below use the Gaussian and exponential samples from
@@ -709,6 +721,7 @@ box volume, rather than intrinsic infinite-medium transport coefficients.</p>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interactive-three-dimensional-views">Interactive three-dimensional views</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#opacity-and-voxel-outlines">Opacity and voxel outlines</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#random-medium-volumes">Random-medium volumes</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gaussian-covariance">Gaussian covariance</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#exponential-covariance">Exponential covariance</a></li>
