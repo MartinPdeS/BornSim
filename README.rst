@@ -1,7 +1,11 @@
 BornSim
 ========
 
-.. image:: https://raw.githubusercontent.com/MartinPdeS/BornSim/HEAD/docs/source/_static/logo.svg
+.. image:: https://raw.githubusercontent.com/MartinPdeS/BornSim/HEAD/docs/images/logo-light.svg#gh-light-mode-only
+   :alt: BornSim logo
+   :width: 100%
+
+.. image:: https://raw.githubusercontent.com/MartinPdeS/BornSim/HEAD/docs/images/logo-dark.svg#gh-dark-mode-only
    :alt: BornSim logo
    :width: 100%
 
